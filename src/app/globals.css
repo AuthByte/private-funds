@@ -69,6 +69,45 @@ button {
   font: inherit;
 }
 
+/* Custom scrollbars — hide native chrome, match dark UI */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(61, 214, 140, 0.35) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(61, 214, 140, 0.28);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(61, 214, 140, 0.5);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
 .dashboard {
   position: relative;
   width: min(1180px, calc(100% - 2rem));
@@ -439,11 +478,12 @@ button {
 .pie-legend {
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 0 0.25rem 0 0;
   display: grid;
   gap: 0.45rem;
   max-height: 280px;
   overflow: auto;
+  scrollbar-gutter: stable;
 }
 
 .pie-legend li {
@@ -641,11 +681,12 @@ button {
 .holdings-list {
   list-style: none;
   margin: 1rem 0 0;
-  padding: 0;
+  padding: 0 0.25rem 0 0;
   display: grid;
   gap: 0.55rem;
   max-height: 480px;
   overflow: auto;
+  scrollbar-gutter: stable;
 }
 
 .holdings-list__btn,
