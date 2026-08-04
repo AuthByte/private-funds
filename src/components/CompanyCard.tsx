@@ -1,6 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import type { CompanyProfile } from "@/data/companies";
+import { companyLogoSrc } from "@/lib/logos";
 
 type Props = {
   company: CompanyProfile;
@@ -10,13 +12,33 @@ type Props = {
 };
 
 export function CompanyCard({ company, holdingPct, sector, onBack }: Props) {
+  const src = companyLogoSrc(company.id);
+  const [failed, setFailed] = useState(false);
+
   return (
     <div className="company-card pie-panel">
       <div className="company-card__header">
-        <div>
-          <p className="company-card__eyebrow">Private company</p>
-          <h2>{company.name}</h2>
-          {sector ? <p className="company-card__sector">{sector}</p> : null}
+        <div className="company-card__title-row">
+          <div className="company-logo" aria-hidden>
+            {src && !failed ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={src}
+                alt=""
+                width={48}
+                height={48}
+                className="brand-logo-img"
+                onError={() => setFailed(true)}
+              />
+            ) : (
+              <span>{company.name.slice(0, 1)}</span>
+            )}
+          </div>
+          <div>
+            <p className="company-card__eyebrow">Private company</p>
+            <h2>{company.name}</h2>
+            {sector ? <p className="company-card__sector">{sector}</p> : null}
+          </div>
         </div>
         <button type="button" className="ghost-btn" onClick={onBack}>
           ← Sectors

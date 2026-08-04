@@ -10,6 +10,7 @@ import {
 import { FundLogo } from "./FundLogo";
 import { SectorPieChart } from "./SectorPieChart";
 import { CompanyCard } from "./CompanyCard";
+import { HoldingLogo } from "./HoldingLogo";
 
 type Props = {
   fund: Fund;
@@ -160,15 +161,25 @@ function HoldingRow({
   maxPct: number;
   clickable?: boolean;
 }) {
+  const company = getCompanyByHoldingName(holding.name);
+
   return (
     <>
       <div className="holdings-list__row">
-        <div>
-          <strong>
-            {holding.name}
-            {clickable ? <span className="holdings-list__hint">View</span> : null}
-          </strong>
-          <span>{holding.sector}</span>
+        <div className="holdings-list__identity">
+          <HoldingLogo
+            companyId={company?.id}
+            name={holding.name}
+          />
+          <div>
+            <strong>
+              {holding.name}
+              {clickable ? (
+                <span className="holdings-list__hint">View</span>
+              ) : null}
+            </strong>
+            <span>{holding.sector}</span>
+          </div>
         </div>
         <em>{holding.percentage.toFixed(2)}%</em>
       </div>
