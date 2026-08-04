@@ -35,6 +35,10 @@ export function FundCard({ fund, selected, onSelect }: Props) {
             <span className="fund-card__ticker">{fund.ticker}</span>
             {pending ? (
               <span className="fund-card__badge">IPO pending</span>
+            ) : fund.exchange.toLowerCase().includes("interval") ? (
+              <span className="fund-card__badge fund-card__badge--muted">
+                Interval
+              </span>
             ) : (
               <span className="fund-card__exchange">{fund.exchange}</span>
             )}

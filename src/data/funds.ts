@@ -239,7 +239,7 @@ export const funds: Fund[] = [
     name: "ARK Venture Fund",
     manager: "ARK Investment Management",
     structure: "Closed-end interval fund",
-    exchange: "Not exchange-listed (quarterly repurchase)",
+    exchange: "Interval fund",
     expenseRatio: 2.9,
     managementFee: 2.75,
     expenseNote:
