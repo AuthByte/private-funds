@@ -93,7 +93,7 @@ export function Dashboard() {
             </p>
             <ul>
               <li>Click any fund card to open holdings by percentage.</li>
-              <li>Expense ratios and NAVs come from filings and fund sites.</li>
+              <li>Click a private company to see valuation, series, and website.</li>
               <li>Prices are static placeholders ready for a live quote API.</li>
             </ul>
             <div className="overview-keys">

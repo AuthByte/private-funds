@@ -1,8 +1,15 @@
-import type { Fund } from "@/data/funds";
-import { premiumToNav } from "@/data/funds";
+"use client";
+
+import { useEffect, useState } from "react";
+import type { Fund, Holding } from "@/data/funds";
+import { premiumToNav, sectorsForFund } from "@/data/funds";
+import {
+  getCompanyByHoldingName,
+  isSelectableHolding,
+} from "@/data/companies";
 import { FundLogo } from "./FundLogo";
 import { SectorPieChart } from "./SectorPieChart";
-import { sectorsForFund } from "@/data/funds";
+import { CompanyCard } from "./CompanyCard";
 
 type Props = {
   fund: Fund;
@@ -19,9 +26,17 @@ function formatMoney(n: number) {
 }
 
 export function FundDetail({ fund, onClose }: Props) {
+  const [selectedHolding, setSelectedHolding] = useState<Holding | null>(null);
   const premium = premiumToNav(fund.price, fund.nav);
   const sectors = sectorsForFund(fund);
   const maxPct = Math.max(...fund.holdings.map((h) => h.percentage), 1);
+  const company = selectedHolding
+    ? getCompanyByHoldingName(selectedHolding.name)
+    : null;
+
+  useEffect(() => {
+    setSelectedHolding(null);
+  }, [fund.ticker]);
 
   return (
     <section className="fund-detail" aria-labelledby="fund-detail-title">
@@ -62,7 +77,11 @@ export function FundDetail({ fund, onClose }: Props) {
           hint={`Mgmt fee ${fund.managementFee.toFixed(2)}%`}
         />
         <Stat label="AUM" value={fund.aum} hint={fund.exchange} />
-        <Stat label="Inception / listing" value={fund.inception} hint={fund.status === "ipo_pending" ? "Expected" : "Listed"} />
+        <Stat
+          label="Inception / listing"
+          value={fund.inception}
+          hint={fund.status === "ipo_pending" ? "Expected" : "Listed"}
+        />
       </div>
 
       {fund.expenseNote ? (
@@ -74,32 +93,53 @@ export function FundDetail({ fund, onClose }: Props) {
           <div className="holdings-panel__header">
             <h3>Holdings</h3>
             <p>
-              As of {fund.holdingsAsOf} · {fund.holdingsSource}
+              As of {fund.holdingsAsOf} · Click a company for details ·{" "}
+              {fund.holdingsSource}
             </p>
           </div>
           <ul className="holdings-list">
-            {fund.holdings.map((h) => (
-              <li key={`${h.name}-${h.sector}`}>
-                <div className="holdings-list__row">
-                  <div>
-                    <strong>{h.name}</strong>
-                    <span>{h.sector}</span>
-                  </div>
-                  <em>{h.percentage.toFixed(2)}%</em>
-                </div>
-                <div className="holdings-list__bar" aria-hidden>
-                  <span style={{ width: `${(h.percentage / maxPct) * 100}%` }} />
-                </div>
-              </li>
-            ))}
+            {fund.holdings.map((h) => {
+              const selectable = isSelectableHolding(h.name);
+              const active = selectedHolding?.name === h.name;
+              return (
+                <li key={`${h.name}-${h.sector}`}>
+                  {selectable ? (
+                    <button
+                      type="button"
+                      className={`holdings-list__btn${active ? " holdings-list__btn--active" : ""}`}
+                      onClick={() =>
+                        setSelectedHolding((prev) =>
+                          prev?.name === h.name ? null : h,
+                        )
+                      }
+                    >
+                      <HoldingRow holding={h} maxPct={maxPct} clickable />
+                    </button>
+                  ) : (
+                    <div className="holdings-list__static">
+                      <HoldingRow holding={h} maxPct={maxPct} />
+                    </div>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
 
-        <SectorPieChart
-          sectors={sectors}
-          title={`${fund.ticker} sectors`}
-          subtitle="Hover a color to inspect each sector"
-        />
+        {company && selectedHolding ? (
+          <CompanyCard
+            company={company}
+            holdingPct={selectedHolding.percentage}
+            sector={selectedHolding.sector}
+            onBack={() => setSelectedHolding(null)}
+          />
+        ) : (
+          <SectorPieChart
+            sectors={sectors}
+            title={`${fund.ticker} sectors`}
+            subtitle="Hover a color for sectors — or click a holding for company details"
+          />
+        )}
       </div>
 
       <p className="fund-detail__disclaimer">
@@ -108,6 +148,34 @@ export function FundDetail({ fund, onClose }: Props) {
         wired. Not investment advice.
       </p>
     </section>
+  );
+}
+
+function HoldingRow({
+  holding,
+  maxPct,
+  clickable,
+}: {
+  holding: Holding;
+  maxPct: number;
+  clickable?: boolean;
+}) {
+  return (
+    <>
+      <div className="holdings-list__row">
+        <div>
+          <strong>
+            {holding.name}
+            {clickable ? <span className="holdings-list__hint">View</span> : null}
+          </strong>
+          <span>{holding.sector}</span>
+        </div>
+        <em>{holding.percentage.toFixed(2)}%</em>
+      </div>
+      <div className="holdings-list__bar" aria-hidden>
+        <span style={{ width: `${(holding.percentage / maxPct) * 100}%` }} />
+      </div>
+    </>
   );
 }
 

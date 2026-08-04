@@ -316,31 +316,31 @@ export function premiumToNav(price: number, nav: number): number | null {
 }
 
 export const SECTOR_COLORS: Record<string, string> = {
-  "Artificial Intelligence": "#0F766E",
-  "Data Infrastructure": "#1D4ED8",
-  Fintech: "#B45309",
-  "Aerospace & Defense": "#334155",
-  Software: "#047857",
-  Healthcare: "#BE123C",
-  Gaming: "#7C3AED",
-  Consumer: "#C2410C",
-  Hardware: "#57534E",
-  Energy: "#CA8A04",
-  Proptech: "#0E7490",
-  Cash: "#94A3B8",
+  "Artificial Intelligence": "#3DD68C",
+  "Data Infrastructure": "#5B8DEF",
+  Fintech: "#E8A06A",
+  "Aerospace & Defense": "#94A3B8",
+  Software: "#34D399",
+  Healthcare: "#F472B6",
+  Gaming: "#A78BFA",
+  Consumer: "#FB923C",
+  Hardware: "#A8A29E",
+  Energy: "#FBBF24",
+  Proptech: "#22D3EE",
+  Cash: "#64748B",
 };
 
 export function colorForSector(sector: string, index = 0): string {
   if (SECTOR_COLORS[sector]) return SECTOR_COLORS[sector];
   const fallback = [
-    "#0F766E",
-    "#1D4ED8",
-    "#B45309",
-    "#334155",
-    "#047857",
-    "#BE123C",
-    "#7C3AED",
-    "#C2410C",
+    "#3DD68C",
+    "#5B8DEF",
+    "#E8A06A",
+    "#94A3B8",
+    "#34D399",
+    "#F472B6",
+    "#A78BFA",
+    "#FB923C",
   ];
   return fallback[index % fallback.length];
 }
