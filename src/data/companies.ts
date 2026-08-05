@@ -466,6 +466,807 @@ export const companies: CompanyProfile[] = [
     description:
       "Distributed GPU cloud aggregating underutilized compute for AI training and inference workloads.",
   },
+  {
+    id: "rvii-shortwave-communications",
+    name: "Shortwave Communications",
+    website: "https://www.google.com/search?q=Shortwave+Communications+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI agents that own work end to end.",
+  },
+  {
+    id: "rvii-limrun",
+    name: "Limrun",
+    website: "https://www.google.com/search?q=Limrun+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "Series Seed-7 Preferred, Series Seed Preferred",
+    description:
+      "iOS and Android cloud sandboxes for AI agents.",
+  },
+  {
+    id: "rvii-adialante",
+    name: "Adialante",
+    website: "https://www.google.com/search?q=Adialante+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Accessible MRI- based cancer screening.",
+  },
+  {
+    id: "rvii-agentic-fabriq",
+    name: "Agentic Fabriq",
+    website: "https://www.google.com/search?q=Agentic+Fabriq+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Control plane for AI agents.",
+  },
+  {
+    id: "rvii-amboras",
+    name: "Amboras",
+    website: "https://www.google.com/search?q=Amboras+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI-native e- commerce platform.",
+  },
+  {
+    id: "rvii-anoria",
+    name: "Anoria",
+    website: "https://www.google.com/search?q=Anoria+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Emotion-reading wearable for improving EQ.",
+  },
+  {
+    id: "rvii-apex-flux",
+    name: "Apex Flux",
+    website: "https://www.google.com/search?q=Apex+Flux+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI agents for complex scheduling coordination.",
+  },
+  {
+    id: "rvii-apollo-atomics",
+    name: "Apollo Atomics",
+    website: "https://www.google.com/search?q=Apollo+Atomics+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Ultra-compact nuclear reactors.",
+  },
+  {
+    id: "rvii-arga-labs",
+    name: "Arga Labs",
+    website: "https://www.google.com/search?q=Arga+Labs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Real-world sandboxes for testing agents and agent- facing software.",
+  },
+  {
+    id: "rvii-arzana",
+    name: "Arzana",
+    website: "https://www.google.com/search?q=Arzana+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Autonomous ERP for manufacturers.",
+  },
+  {
+    id: "rvii-aseon-labs",
+    name: "Aseon Labs",
+    website: "https://www.google.com/search?q=Aseon+Labs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Robotic pit stops for self-driving cars.",
+  },
+  {
+    id: "rvii-asimov-robotics",
+    name: "Asimov Robotics",
+    website: "https://www.google.com/search?q=Asimov+Robotics+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Human movement data for humanoid robots.",
+  },
+  {
+    id: "rvii-autumn-ai",
+    name: "Autumn AI",
+    website: "https://www.google.com/search?q=Autumn+AI+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Real-time prospect signals for outbound sales.",
+  },
+  {
+    id: "rvii-avea-robotics",
+    name: "Avea Robotics",
+    website: "https://www.google.com/search?q=Avea+Robotics+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Human-in-the-loop teleoperation for robots.",
+  },
+  {
+    id: "rvii-axionorbital-space",
+    name: "AxionOrbital Space",
+    website: "https://www.google.com/search?q=AxionOrbital+Space+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Foundation models for 24/7 Earth observation.",
+  },
+  {
+    id: "rvii-biostack-platforms",
+    name: "BioStack Platforms",
+    website: "https://www.google.com/search?q=BioStack+Platforms+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Real-world training environments for healthcare AI.",
+  },
+  {
+    id: "rvii-caretta",
+    name: "Caretta",
+    website: "https://www.google.com/search?q=Caretta+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Real-time AI for sales calls.",
+  },
+  {
+    id: "rvii-jinba",
+    name: "Jinba",
+    website: "https://www.google.com/search?q=Jinba+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Chat-based automation for enterprise workflows.",
+  },
+  {
+    id: "rvii-catchback-cards",
+    name: "CatchBack Cards",
+    website: "https://www.google.com/search?q=CatchBack+Cards+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Platform for creating and ripping digital collectible packs.",
+  },
+  {
+    id: "rvii-celltype",
+    name: "CellType",
+    website: "https://www.google.com/search?q=CellType+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Agentic drug discovery on simulated human biology.",
+  },
+  {
+    id: "rvii-complir",
+    name: "Complir",
+    website: "https://www.google.com/search?q=Complir+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI-powered compliance for physical products.",
+  },
+  {
+    id: "rvii-crosslayer-labs",
+    name: "Crosslayer Labs",
+    website: "https://www.google.com/search?q=Crosslayer+Labs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Protection and monitoring for websites and APIs.",
+  },
+  {
+    id: "rvii-crow",
+    name: "Crow",
+    website: "https://www.google.com/search?q=Crow+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI platform for commercial real estate.",
+  },
+  {
+    id: "rvii-cumulus-compute-labs",
+    name: "Cumulus Compute Labs",
+    website: "https://www.google.com/search?q=Cumulus+Compute+Labs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Serverless GPU cloud for fast multimodal inference.",
+  },
+  {
+    id: "rvii-daymi",
+    name: "Daymi",
+    website: "https://www.google.com/search?q=Daymi+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI agents automating customer success.",
+  },
+  {
+    id: "rvii-didit-identity",
+    name: "Didit Identity",
+    website: "https://www.google.com/search?q=Didit+Identity+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Identity verification and fraud infrastructure.",
+  },
+  {
+    id: "rvii-dronetector",
+    name: "DroneTector",
+    website: "https://www.google.com/search?q=DroneTector+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Detection and tracking for small drones.",
+  },
+  {
+    id: "rvii-eden-robotics",
+    name: "Eden Robotics",
+    website: "https://www.google.com/search?q=Eden+Robotics+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Multi-use autonomous robots sold as a service.",
+  },
+  {
+    id: "rvii-expanse-compute",
+    name: "Expanse Compute",
+    website: "https://www.google.com/search?q=Expanse+Compute+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Intelligence layer that unlocks wasted GPU capacity.",
+  },
+  {
+    id: "rvii-formative-intelligence",
+    name: "Formative Intelligence",
+    website: "https://www.google.com/search?q=Formative+Intelligence+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Fan-subscription platform for AI- original films and series.",
+  },
+  {
+    id: "rvii-synthetic-sciences",
+    name: "Synthetic Sciences",
+    website: "https://www.google.com/search?q=Synthetic+Sciences+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Foundation models for scientific research.",
+  },
+  {
+    id: "rvii-instaagent",
+    name: "InstaAgent",
+    website: "https://www.google.com/search?q=InstaAgent+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Persona-scaled marketing campaigns for consumer brands.",
+  },
+  {
+    id: "rvii-jigsawstack",
+    name: "JigsawStack",
+    website: "https://www.google.com/search?q=JigsawStack+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI model for high- accuracy deterministic tasks.",
+  },
+  {
+    id: "rvii-kelai-tech",
+    name: "KelAI Tech",
+    website: "https://www.google.com/search?q=KelAI+Tech+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Autonomous AI quant for funds and traders.",
+  },
+  {
+    id: "rvii-keyframe-labs",
+    name: "Keyframe Labs",
+    website: "https://www.google.com/search?q=Keyframe+Labs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Lifelike AI avatars for agent video calls.",
+  },
+  {
+    id: "rvii-klaimee-labs",
+    name: "Klaimee Labs",
+    website: "https://www.google.com/search?q=Klaimee+Labs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Liability insurance for AI agents.",
+  },
+  {
+    id: "rvii-known-quantity-labs",
+    name: "Known Quantity Labs",
+    website: "https://www.google.com/search?q=Known+Quantity+Labs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Institutional infrastructure for prediction markets.",
+  },
+  {
+    id: "rvii-lambda-systems",
+    name: "Lambda Systems",
+    website: "https://www.google.com/search?q=Lambda+Systems+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Payments infrastructure for voice agents.",
+  },
+  {
+    id: "rvii-laminar-run",
+    name: "Laminar Run",
+    website: "https://www.google.com/search?q=Laminar+Run+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Scalable automation for Windows desktop apps.",
+  },
+  {
+    id: "rvii-legalos",
+    name: "LegalOS",
+    website: "https://www.google.com/search?q=LegalOS+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI-native immigration law firm.",
+  },
+  {
+    id: "rvii-lumius-imaging",
+    name: "Lumius Imaging",
+    website: "https://www.google.com/search?q=Lumius+Imaging+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Fast, accessible 3D ultrasound anyone can use.",
+  },
+  {
+    id: "rvii-matforge",
+    name: "Matforge",
+    website: "https://www.google.com/search?q=Matforge+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI scientists for semiconductor materials discovery.",
+  },
+  {
+    id: "rvii-maywood-ai",
+    name: "Maywood AI",
+    website: "https://www.google.com/search?q=Maywood+AI+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Finance-compliant proactive AI running 24/7.",
+  },
+  {
+    id: "rvii-autositu",
+    name: "AutoSitu",
+    website: "https://www.google.com/search?q=AutoSitu+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI-native workspace for development plan reviews.",
+  },
+  {
+    id: "rvii-opalite-health",
+    name: "Opalite Health",
+    website: "https://www.google.com/search?q=Opalite+Health+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI translation for healthcare providers and patients.",
+  },
+  {
+    id: "rvii-ornadyne",
+    name: "Ornadyne",
+    website: "https://www.google.com/search?q=Ornadyne+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Robotic birds for surveillance.",
+  },
+  {
+    id: "rvii-oxus-ai",
+    name: "Oxus AI",
+    website: "https://www.google.com/search?q=Oxus+AI+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI automation for internal audit workflows.",
+  },
+  {
+    id: "rvii-panta-insurance-solutions",
+    name: "Panta Insurance Solutions",
+    website: "https://www.google.com/search?q=Panta+Insurance+Solutions+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI-native commercial insurance brokerage.",
+  },
+  {
+    id: "rvii-plena",
+    name: "Plena",
+    website: "https://www.google.com/search?q=Plena+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI operating system for specialty medicine practices.",
+  },
+  {
+    id: "rvii-prana-ai",
+    name: "Prana AI",
+    website: "https://www.google.com/search?q=Prana+AI+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI primary care doctor in your pocket.",
+  },
+  {
+    id: "rvii-prototyping",
+    name: "Prototyping",
+    website: "https://www.google.com/search?q=Prototyping+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Autonomous manufacturing for mechanical parts.",
+  },
+  {
+    id: "rvii-qomplement",
+    name: "Qomplement",
+    website: "https://www.google.com/search?q=Qomplement+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Agentic ERP for supply chain operations.",
+  },
+  {
+    id: "rvii-reasonblocks",
+    name: "ReasonBlocks",
+    website: "https://www.google.com/search?q=ReasonBlocks+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Runtime layer for AI agents.",
+  },
+  {
+    id: "rvii-relay-innovations",
+    name: "Relay Innovations",
+    website: "https://www.google.com/search?q=Relay+Innovations+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Phone numbers for AI agents.",
+  },
+  {
+    id: "rvii-replicas-group",
+    name: "Replicas Group",
+    website: "https://www.google.com/search?q=Replicas+Group+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Cloud infrastructure for running coding agents.",
+  },
+  {
+    id: "rvii-rmj-labs",
+    name: "RMJ Labs",
+    website: "https://www.google.com/search?q=RMJ+Labs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI agents that build personal injury cases.",
+  },
+  {
+    id: "rvii-rudus",
+    name: "Rudus",
+    website: "https://www.google.com/search?q=Rudus+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI takeoffs and estimation for concrete contractors.",
+  },
+  {
+    id: "rvii-ruma",
+    name: "Ruma",
+    website: "https://www.google.com/search?q=Ruma+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Operations stack for biologic infusion clinics.",
+  },
+  {
+    id: "rvii-samora-ai",
+    name: "Samora AI",
+    website: "https://www.google.com/search?q=Samora+AI+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Multilingual AI voice agents.",
+  },
+  {
+    id: "rvii-sarah-ai",
+    name: "Sarah AI",
+    website: "https://www.google.com/search?q=Sarah+AI+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Context layer for AI- native CPG brands.",
+  },
+  {
+    id: "rvii-second-stage-labs",
+    name: "Second Stage Labs",
+    website: "https://www.google.com/search?q=Second+Stage+Labs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Communication infrastructure for AI agents.",
+  },
+  {
+    id: "rvii-sharedgenes",
+    name: "SharedGenes",
+    website: "https://www.google.com/search?q=SharedGenes+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI health assistant for chronic illness.",
+  },
+  {
+    id: "rvii-shotwell",
+    name: "Shotwell",
+    website: "https://www.google.com/search?q=Shotwell+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Observability layer for robotics.",
+  },
+  {
+    id: "rvii-silmaril-security",
+    name: "Silmaril Security",
+    website: "https://www.google.com/search?q=Silmaril+Security+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Runtime security for self-improving AI.",
+  },
+  {
+    id: "rvii-smol-machines",
+    name: "Smol Machines",
+    website: "https://www.google.com/search?q=Smol+Machines+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Portable, self- contained virtual machines for shipping software.",
+  },
+  {
+    id: "rvii-sparkley",
+    name: "Sparkley",
+    website: "https://www.google.com/search?q=Sparkley+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI agents that grow revenue for home services businesses.",
+  },
+  {
+    id: "rvii-speedtrain",
+    name: "Speedtrain",
+    website: "https://www.google.com/search?q=Speedtrain+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI systems that run AI infrastructure.",
+  },
+  {
+    id: "rvii-spotpay",
+    name: "SpotPay",
+    website: "https://www.google.com/search?q=SpotPay+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Global stablecoin bank account.",
+  },
+  {
+    id: "rvii-surtr-defense-systems",
+    name: "Surtr Defense Systems",
+    website: "https://www.google.com/search?q=Surtr+Defense+Systems+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Hardware-agnostic operating system for drone defense.",
+  },
+  {
+    id: "rvii-tenet-industries",
+    name: "Tenet Industries",
+    website: "https://www.google.com/search?q=Tenet+Industries+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Low-cost mass- producible defense systems.",
+  },
+  {
+    id: "rvii-terminal-use",
+    name: "Terminal Use",
+    website: "https://www.google.com/search?q=Terminal+Use+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Orchestration platform for background agents.",
+  },
+  {
+    id: "rvii-the-general-aviation-company",
+    name: "The General Aviation Company",
+    website: "https://www.google.com/search?q=The+General+Aviation+Company+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "New ATC (Air Traffic Control) system connecting aircraft to the internet.",
+  },
+  {
+    id: "rvii-unifold",
+    name: "Unifold",
+    website: "https://www.google.com/search?q=Unifold+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Multi-chain deposit and payment infrastructure.",
+  },
+  {
+    id: "rvii-unilabs",
+    name: "Unilabs",
+    website: "https://www.google.com/search?q=Unilabs+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI voice agents for on-premises telephony.",
+  },
+  {
+    id: "rvii-veriad",
+    name: "Veriad",
+    website: "https://www.google.com/search?q=Veriad+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI assistant for email and calendar.",
+  },
+  {
+    id: "rvii-visibl-semiconductors",
+    name: "Visibl Semiconductors",
+    website: "https://www.google.com/search?q=Visibl+Semiconductors+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI agents for faster, lower-cost custom silicon.",
+  },
+  {
+    id: "rvii-voxel-energy",
+    name: "Voxel Energy",
+    website: "https://www.google.com/search?q=Voxel+Energy+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Data centers powered by solar and repurposed batteries.",
+  },
+  {
+    id: "rvii-voygr-tech",
+    name: "Voygr Tech",
+    website: "https://www.google.com/search?q=Voygr+Tech+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Place intelligence APIs for AI apps and agents.",
+  },
+  {
+    id: "rvii-workable-solutions",
+    name: "Workable Solutions",
+    website: "https://www.google.com/search?q=Workable+Solutions+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "AI-native code hosting and development platform.",
+  },
+  {
+    id: "rvii-luel",
+    name: "Luel",
+    website: "https://www.google.com/search?q=Luel+startup+Y+Combinator",
+    founded: "—",
+    valuation: "Seed / early-stage (private)",
+    series: "SAFE",
+    description:
+      "Rights-cleared training data from everyday words and actions.",
+  },
+
 ];
 
 const byName = new Map<string, CompanyProfile>();
@@ -477,7 +1278,7 @@ for (const c of companies) {
 }
 
 export function getCompanyByHoldingName(name: string): CompanyProfile | null {
-  if (/^cash\b/i.test(name) || /other holdings/i.test(name) || /^yc /i.test(name)) {
+  if (/^cash\b/i.test(name) || /other holdings/i.test(name)) {
     return null;
   }
   return byName.get(name.toLowerCase()) ?? null;
