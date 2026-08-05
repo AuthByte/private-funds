@@ -2,6 +2,8 @@ export type Holding = {
   name: string;
   percentage: number;
   sector: string;
+  /** Fair value in USD when disclosed (e.g. RVII N-2/A) */
+  fairValueUsd?: number;
 };
 
 export type SectorWeight = {
@@ -31,6 +33,8 @@ export type Fund = {
   price: number;
   priceAsOf: string;
   aum: string;
+  /** Numeric AUM (USD) used for estimated holding values */
+  aumUsd: number;
   inception: string;
   status: "listed" | "ipo_pending";
   logoColor: string;
@@ -72,6 +76,7 @@ export const funds: Fund[] = [
     price: 26.4,
     priceAsOf: "2026-08-04 (placeholder)",
     aum: "$655M",
+    aumUsd: 655000000,
     inception: "2026-03-06",
     status: "listed",
     logoColor: "#00C805",
@@ -112,6 +117,7 @@ export const funds: Fund[] = [
     price: 25.0,
     priceAsOf: "IPO expected ~$25 (Aug 13, 2026)",
     aum: "~$20.6M seed portfolio",
+    aumUsd: 20650000,
     inception: "2026-08-13 (expected)",
     status: "ipo_pending",
     logoColor: "#0B5F1A",
@@ -121,86 +127,86 @@ export const funds: Fund[] = [
     holdingsAsOf: "2026-08-03",
     holdingsSource: "SEC Form N-2/A portfolio companies table (File No. 333-297168)",
     holdings: [
-      { name: "Shortwave Communications", percentage: 4.90, sector: "Artificial Intelligence" },
-      { name: "Limrun", percentage: 1.45, sector: "Data Infrastructure" },
-      { name: "Adialante", percentage: 1.21, sector: "Healthcare" },
-      { name: "Agentic Fabriq", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Amboras", percentage: 1.21, sector: "Consumer" },
-      { name: "Anoria", percentage: 1.21, sector: "Healthcare" },
-      { name: "Apex Flux", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Apollo Atomics", percentage: 1.21, sector: "Aerospace & Defense" },
-      { name: "Arga Labs", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Arzana", percentage: 1.21, sector: "Hardware" },
-      { name: "Aseon Labs", percentage: 1.21, sector: "Hardware" },
-      { name: "Asimov Robotics", percentage: 1.21, sector: "Hardware" },
-      { name: "Autumn AI", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Avea Robotics", percentage: 1.21, sector: "Hardware" },
-      { name: "AxionOrbital Space", percentage: 1.21, sector: "Aerospace & Defense" },
-      { name: "BioStack Platforms", percentage: 1.21, sector: "Healthcare" },
-      { name: "Caretta", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Jinba", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "CatchBack Cards", percentage: 1.21, sector: "Consumer" },
-      { name: "CellType", percentage: 1.21, sector: "Healthcare" },
-      { name: "Complir", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Crosslayer Labs", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Crow", percentage: 1.21, sector: "Consumer" },
-      { name: "Cumulus Compute Labs", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Daymi", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Didit Identity", percentage: 1.21, sector: "Fintech" },
-      { name: "DroneTector", percentage: 1.21, sector: "Hardware" },
-      { name: "Eden Robotics", percentage: 1.21, sector: "Hardware" },
-      { name: "Expanse Compute", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Formative Intelligence", percentage: 1.21, sector: "Consumer" },
-      { name: "Synthetic Sciences", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "InstaAgent", percentage: 1.21, sector: "Consumer" },
-      { name: "JigsawStack", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "KelAI Tech", percentage: 1.21, sector: "Fintech" },
-      { name: "Keyframe Labs", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Klaimee Labs", percentage: 1.21, sector: "Fintech" },
-      { name: "Known Quantity Labs", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Lambda Systems", percentage: 1.21, sector: "Fintech" },
-      { name: "Laminar Run", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "LegalOS", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Lumius Imaging", percentage: 1.21, sector: "Healthcare" },
-      { name: "Matforge", percentage: 1.21, sector: "Hardware" },
-      { name: "Maywood AI", percentage: 1.21, sector: "Fintech" },
-      { name: "AutoSitu", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Opalite Health", percentage: 1.21, sector: "Healthcare" },
-      { name: "Ornadyne", percentage: 1.21, sector: "Aerospace & Defense" },
-      { name: "Oxus AI", percentage: 1.21, sector: "Fintech" },
-      { name: "Panta Insurance Solutions", percentage: 1.21, sector: "Fintech" },
-      { name: "Plena", percentage: 1.21, sector: "Healthcare" },
-      { name: "Prana AI", percentage: 1.21, sector: "Healthcare" },
-      { name: "Prototyping", percentage: 1.21, sector: "Hardware" },
-      { name: "Qomplement", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "ReasonBlocks", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Relay Innovations", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Replicas Group", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "RMJ Labs", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Rudus", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Ruma", percentage: 1.21, sector: "Healthcare" },
-      { name: "Samora AI", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Sarah AI", percentage: 1.21, sector: "Consumer" },
-      { name: "Second Stage Labs", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "SharedGenes", percentage: 1.21, sector: "Healthcare" },
-      { name: "Shotwell", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Silmaril Security", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Smol Machines", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Sparkley", percentage: 1.21, sector: "Consumer" },
-      { name: "Speedtrain", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "SpotPay", percentage: 1.21, sector: "Fintech" },
-      { name: "Surtr Defense Systems", percentage: 1.21, sector: "Aerospace & Defense" },
-      { name: "Tenet Industries", percentage: 1.21, sector: "Aerospace & Defense" },
-      { name: "Terminal Use", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "The General Aviation Company", percentage: 1.21, sector: "Aerospace & Defense" },
-      { name: "Unifold", percentage: 1.21, sector: "Fintech" },
-      { name: "Unilabs", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Veriad", percentage: 1.21, sector: "Artificial Intelligence" },
-      { name: "Visibl Semiconductors", percentage: 1.21, sector: "Hardware" },
-      { name: "Voxel Energy", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Voygr Tech", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Workable Solutions", percentage: 1.21, sector: "Data Infrastructure" },
-      { name: "Luel", percentage: 0.48, sector: "Artificial Intelligence" },
+      { name: "Shortwave Communications", percentage: 4.90, sector: "Artificial Intelligence", fairValueUsd: 1000000 },
+      { name: "Limrun", percentage: 1.45, sector: "Data Infrastructure", fairValueUsd: 298376.65 },
+      { name: "Adialante", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Agentic Fabriq", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Amboras", percentage: 1.21, sector: "Consumer", fairValueUsd: 250000 },
+      { name: "Anoria", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Apex Flux", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Apollo Atomics", percentage: 1.21, sector: "Aerospace & Defense", fairValueUsd: 250000 },
+      { name: "Arga Labs", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Arzana", percentage: 1.21, sector: "Hardware", fairValueUsd: 250000 },
+      { name: "Aseon Labs", percentage: 1.21, sector: "Hardware", fairValueUsd: 250000 },
+      { name: "Asimov Robotics", percentage: 1.21, sector: "Hardware", fairValueUsd: 250000 },
+      { name: "Autumn AI", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Avea Robotics", percentage: 1.21, sector: "Hardware", fairValueUsd: 250000 },
+      { name: "AxionOrbital Space", percentage: 1.21, sector: "Aerospace & Defense", fairValueUsd: 250000 },
+      { name: "BioStack Platforms", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Caretta", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Jinba", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "CatchBack Cards", percentage: 1.21, sector: "Consumer", fairValueUsd: 250000 },
+      { name: "CellType", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Complir", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Crosslayer Labs", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Crow", percentage: 1.21, sector: "Consumer", fairValueUsd: 250000 },
+      { name: "Cumulus Compute Labs", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Daymi", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Didit Identity", percentage: 1.21, sector: "Fintech", fairValueUsd: 250000 },
+      { name: "DroneTector", percentage: 1.21, sector: "Hardware", fairValueUsd: 250000 },
+      { name: "Eden Robotics", percentage: 1.21, sector: "Hardware", fairValueUsd: 250000 },
+      { name: "Expanse Compute", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Formative Intelligence", percentage: 1.21, sector: "Consumer", fairValueUsd: 250000 },
+      { name: "Synthetic Sciences", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "InstaAgent", percentage: 1.21, sector: "Consumer", fairValueUsd: 250000 },
+      { name: "JigsawStack", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "KelAI Tech", percentage: 1.21, sector: "Fintech", fairValueUsd: 250000 },
+      { name: "Keyframe Labs", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Klaimee Labs", percentage: 1.21, sector: "Fintech", fairValueUsd: 250000 },
+      { name: "Known Quantity Labs", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Lambda Systems", percentage: 1.21, sector: "Fintech", fairValueUsd: 250000 },
+      { name: "Laminar Run", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "LegalOS", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Lumius Imaging", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Matforge", percentage: 1.21, sector: "Hardware", fairValueUsd: 250000 },
+      { name: "Maywood AI", percentage: 1.21, sector: "Fintech", fairValueUsd: 250000 },
+      { name: "AutoSitu", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Opalite Health", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Ornadyne", percentage: 1.21, sector: "Aerospace & Defense", fairValueUsd: 250000 },
+      { name: "Oxus AI", percentage: 1.21, sector: "Fintech", fairValueUsd: 250000 },
+      { name: "Panta Insurance Solutions", percentage: 1.21, sector: "Fintech", fairValueUsd: 250000 },
+      { name: "Plena", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Prana AI", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Prototyping", percentage: 1.21, sector: "Hardware", fairValueUsd: 250000 },
+      { name: "Qomplement", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "ReasonBlocks", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Relay Innovations", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Replicas Group", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "RMJ Labs", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Rudus", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Ruma", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Samora AI", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Sarah AI", percentage: 1.21, sector: "Consumer", fairValueUsd: 250000 },
+      { name: "Second Stage Labs", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "SharedGenes", percentage: 1.21, sector: "Healthcare", fairValueUsd: 250000 },
+      { name: "Shotwell", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Silmaril Security", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Smol Machines", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Sparkley", percentage: 1.21, sector: "Consumer", fairValueUsd: 250000 },
+      { name: "Speedtrain", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "SpotPay", percentage: 1.21, sector: "Fintech", fairValueUsd: 250000 },
+      { name: "Surtr Defense Systems", percentage: 1.21, sector: "Aerospace & Defense", fairValueUsd: 250000 },
+      { name: "Tenet Industries", percentage: 1.21, sector: "Aerospace & Defense", fairValueUsd: 250000 },
+      { name: "Terminal Use", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "The General Aviation Company", percentage: 1.21, sector: "Aerospace & Defense", fairValueUsd: 250000 },
+      { name: "Unifold", percentage: 1.21, sector: "Fintech", fairValueUsd: 250000 },
+      { name: "Unilabs", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Veriad", percentage: 1.21, sector: "Artificial Intelligence", fairValueUsd: 250000 },
+      { name: "Visibl Semiconductors", percentage: 1.21, sector: "Hardware", fairValueUsd: 250000 },
+      { name: "Voxel Energy", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Voygr Tech", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Workable Solutions", percentage: 1.21, sector: "Data Infrastructure", fairValueUsd: 250000 },
+      { name: "Luel", percentage: 0.48, sector: "Artificial Intelligence", fairValueUsd: 100000 },
     ],
   },
   {
@@ -219,6 +225,7 @@ export const funds: Fund[] = [
     price: 32.9,
     priceAsOf: "2026-05 (placeholder)",
     aum: "~$743M portfolio",
+    aumUsd: 743000000,
     inception: "2024-03-26 (listed)",
     status: "listed",
     logoColor: "#1A1A2E",
@@ -277,6 +284,7 @@ export const funds: Fund[] = [
     price: 92.0,
     priceAsOf: "2026-05-01 (placeholder)",
     aum: "~$679M",
+    aumUsd: 679000000,
     inception: "2022-07-25 (listed 2026-03-19)",
     status: "listed",
     logoColor: "#0D7377",
@@ -320,6 +328,7 @@ export const funds: Fund[] = [
     price: 28.5,
     priceAsOf: "Priced at NAV (interval fund)",
     aum: "~$711M",
+    aumUsd: 711000000,
     inception: "2022-09-23",
     status: "listed",
     logoColor: "#5B21B6",
@@ -379,6 +388,54 @@ export function aggregateSectorExposure(sourceFunds: Fund[] = funds): SectorWeig
       percentage: Number((sum / n).toFixed(2)),
     }))
     .sort((a, b) => b.percentage - a.percentage);
+}
+
+
+export type FundHoldingExposure = {
+  fundId: string;
+  ticker: string;
+  fundName: string;
+  percentage: number;
+  valueUsd: number;
+  valueIsExact: boolean;
+};
+
+/** Find every fund sleeve that holds this company (by name or aliases). */
+export function getCompanyFundExposures(
+  companyName: string,
+  aliases: string[] = [],
+): FundHoldingExposure[] {
+  const names = new Set(
+    [companyName, ...aliases].map((n) => n.toLowerCase()),
+  );
+  const out: FundHoldingExposure[] = [];
+
+  for (const fund of funds) {
+    for (const h of fund.holdings) {
+      if (!names.has(h.name.toLowerCase())) continue;
+      const exact = h.fairValueUsd != null;
+      const valueUsd = exact
+        ? h.fairValueUsd!
+        : (fund.aumUsd * h.percentage) / 100;
+      out.push({
+        fundId: fund.id,
+        ticker: fund.ticker,
+        fundName: fund.name,
+        percentage: h.percentage,
+        valueUsd,
+        valueIsExact: exact,
+      });
+    }
+  }
+
+  return out.sort((a, b) => b.valueUsd - a.valueUsd);
+}
+
+export function formatHoldingValue(n: number): string {
+  if (n >= 1_000_000_000) return `$${(n / 1_000_000_000).toFixed(2)}B`;
+  if (n >= 1_000_000) return `$${(n / 1_000_000).toFixed(2)}M`;
+  if (n >= 1_000) return `$${(n / 1_000).toFixed(0)}K`;
+  return `$${Math.round(n).toLocaleString("en-US")}`;
 }
 
 export function premiumToNav(price: number, nav: number): number | null {

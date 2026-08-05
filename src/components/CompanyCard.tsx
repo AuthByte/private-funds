@@ -2,7 +2,12 @@
 
 import { useState } from "react";
 import type { CompanyProfile } from "@/data/companies";
-import { companyLogoSrc } from "@/lib/logos";
+import {
+  formatHoldingValue,
+  getCompanyFundExposures,
+  type FundHoldingExposure,
+} from "@/data/funds";
+import { companyLogoSrc, fundLogoSrc } from "@/lib/logos";
 
 type Props = {
   company: CompanyProfile;
@@ -14,6 +19,11 @@ type Props = {
 export function CompanyCard({ company, holdingPct, sector, onBack }: Props) {
   const src = companyLogoSrc(company.id);
   const [failed, setFailed] = useState(false);
+  const exposures = getCompanyFundExposures(
+    company.name,
+    company.aliases ?? [],
+  );
+  const totalValue = exposures.reduce((sum, e) => sum + e.valueUsd, 0);
 
   return (
     <div className="company-card pie-panel">
@@ -62,10 +72,25 @@ export function CompanyCard({ company, holdingPct, sector, onBack }: Props) {
         </div>
         {holdingPct !== undefined ? (
           <div>
-            <span>Fund weight</span>
+            <span>This fund weight</span>
             <strong>{holdingPct.toFixed(2)}%</strong>
           </div>
         ) : null}
+      </div>
+
+      <div className="company-card__funds">
+        <div className="company-card__funds-header">
+          <h3>Fund holdings</h3>
+          <p>
+            {exposures.length} fund{exposures.length === 1 ? "" : "s"} · ~{" "}
+            {formatHoldingValue(totalValue)} combined
+          </p>
+        </div>
+        <ul className="company-fund-list">
+          {exposures.map((e) => (
+            <FundHoldingRow key={`${e.fundId}-${e.ticker}`} exposure={e} />
+          ))}
+        </ul>
       </div>
 
       <a
@@ -79,9 +104,48 @@ export function CompanyCard({ company, holdingPct, sector, onBack }: Props) {
       </a>
 
       <p className="company-card__note">
-        Valuation and round data are from public reporting and may lag private
-        transactions. Not investment advice.
+        Holding values use disclosed fair value when available (RVII), otherwise
+        estimated from fund AUM × weight. Valuations may lag. Not investment
+        advice.
       </p>
     </div>
+  );
+}
+
+function FundHoldingRow({ exposure }: { exposure: FundHoldingExposure }) {
+  const logo = fundLogoSrc(exposure.fundId) ?? fundLogoSrc(exposure.ticker);
+  const [failed, setFailed] = useState(false);
+
+  return (
+    <li className="company-fund-list__item">
+      <div className="company-fund-list__identity">
+        <div className="company-fund-list__logo" aria-hidden>
+          {logo && !failed ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={logo}
+              alt=""
+              width={28}
+              height={28}
+              className="brand-logo-img"
+              onError={() => setFailed(true)}
+            />
+          ) : (
+            <span>{exposure.ticker.slice(0, 2)}</span>
+          )}
+        </div>
+        <div>
+          <strong>{exposure.ticker}</strong>
+          <span>{exposure.fundName}</span>
+        </div>
+      </div>
+      <div className="company-fund-list__meta">
+        <em>{formatHoldingValue(exposure.valueUsd)}</em>
+        <span>
+          {exposure.percentage.toFixed(2)}%
+          {exposure.valueIsExact ? " · disclosed" : " · est."}
+        </span>
+      </div>
+    </li>
   );
 }

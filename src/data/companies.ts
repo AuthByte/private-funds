@@ -469,7 +469,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-shortwave-communications",
     name: "Shortwave Communications",
-    website: "https://www.google.com/search?q=Shortwave+Communications+startup+Y+Combinator",
+    website: "https://tasklet.ai",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -479,7 +479,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-limrun",
     name: "Limrun",
-    website: "https://www.google.com/search?q=Limrun+startup+Y+Combinator",
+    website: "https://lim.run",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "Series Seed-7 Preferred, Series Seed Preferred",
@@ -489,7 +489,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-adialante",
     name: "Adialante",
-    website: "https://www.google.com/search?q=Adialante+startup+Y+Combinator",
+    website: "http://www.adialante.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -499,7 +499,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-agentic-fabriq",
     name: "Agentic Fabriq",
-    website: "https://www.google.com/search?q=Agentic+Fabriq+startup+Y+Combinator",
+    website: "https://www.agenticfabriq.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -509,7 +509,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-amboras",
     name: "Amboras",
-    website: "https://www.google.com/search?q=Amboras+startup+Y+Combinator",
+    website: "https://amboras.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -519,7 +519,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-anoria",
     name: "Anoria",
-    website: "https://www.google.com/search?q=Anoria+startup+Y+Combinator",
+    website: "https://www.anoria.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -529,7 +529,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-apex-flux",
     name: "Apex Flux",
-    website: "https://www.google.com/search?q=Apex+Flux+startup+Y+Combinator",
+    website: "https://apexflux.ai",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -539,7 +539,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-apollo-atomics",
     name: "Apollo Atomics",
-    website: "https://www.google.com/search?q=Apollo+Atomics+startup+Y+Combinator",
+    website: "https://apolloatomics.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -549,7 +549,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-arga-labs",
     name: "Arga Labs",
-    website: "https://www.google.com/search?q=Arga+Labs+startup+Y+Combinator",
+    website: "https://www.argalabs.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -559,7 +559,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-arzana",
     name: "Arzana",
-    website: "https://www.google.com/search?q=Arzana+startup+Y+Combinator",
+    website: "https://www.arzana.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -569,7 +569,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-aseon-labs",
     name: "Aseon Labs",
-    website: "https://www.google.com/search?q=Aseon+Labs+startup+Y+Combinator",
+    website: "https://www.aseonlabs.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -579,7 +579,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-asimov-robotics",
     name: "Asimov Robotics",
-    website: "https://www.google.com/search?q=Asimov+Robotics+startup+Y+Combinator",
+    website: "https://tryasimov.ai/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -589,7 +589,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-autumn-ai",
     name: "Autumn AI",
-    website: "https://www.google.com/search?q=Autumn+AI+startup+Y+Combinator",
+    website: "https://autumnai.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -599,7 +599,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-avea-robotics",
     name: "Avea Robotics",
-    website: "https://www.google.com/search?q=Avea+Robotics+startup+Y+Combinator",
+    website: "https://www.avearobotics.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -609,7 +609,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-axionorbital-space",
     name: "AxionOrbital Space",
-    website: "https://www.google.com/search?q=AxionOrbital+Space+startup+Y+Combinator",
+    website: "https://axionorbital.space/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -619,7 +619,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-biostack-platforms",
     name: "BioStack Platforms",
-    website: "https://www.google.com/search?q=BioStack+Platforms+startup+Y+Combinator",
+    website: "https://www.getbiostack.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -629,7 +629,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-caretta",
     name: "Caretta",
-    website: "https://www.google.com/search?q=Caretta+startup+Y+Combinator",
+    website: "https://www.caretta.so",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -639,7 +639,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-jinba",
     name: "Jinba",
-    website: "https://www.google.com/search?q=Jinba+startup+Y+Combinator",
+    website: "https://jinba.io",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -649,7 +649,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-catchback-cards",
     name: "CatchBack Cards",
-    website: "https://www.google.com/search?q=CatchBack+Cards+startup+Y+Combinator",
+    website: "https://catchbackcards.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -659,7 +659,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-celltype",
     name: "CellType",
-    website: "https://www.google.com/search?q=CellType+startup+Y+Combinator",
+    website: "https://www.celltype.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -669,7 +669,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-complir",
     name: "Complir",
-    website: "https://www.google.com/search?q=Complir+startup+Y+Combinator",
+    website: "https://complir.io/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -679,7 +679,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-crosslayer-labs",
     name: "Crosslayer Labs",
-    website: "https://www.google.com/search?q=Crosslayer+Labs+startup+Y+Combinator",
+    website: "https://www.crosslayerlabs.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -689,7 +689,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-crow",
     name: "Crow",
-    website: "https://www.google.com/search?q=Crow+startup+Y+Combinator",
+    website: "https://www.usecrow.ai/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -699,7 +699,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-cumulus-compute-labs",
     name: "Cumulus Compute Labs",
-    website: "https://www.google.com/search?q=Cumulus+Compute+Labs+startup+Y+Combinator",
+    website: "https://cumuluslabs.io",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -709,7 +709,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-daymi",
     name: "Daymi",
-    website: "https://www.google.com/search?q=Daymi+startup+Y+Combinator",
+    website: "https://www.pollen.cx/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -719,7 +719,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-didit-identity",
     name: "Didit Identity",
-    website: "https://www.google.com/search?q=Didit+Identity+startup+Y+Combinator",
+    website: "https://didit.me/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -729,7 +729,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-dronetector",
     name: "DroneTector",
-    website: "https://www.google.com/search?q=DroneTector+startup+Y+Combinator",
+    website: "https://milliray.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -739,7 +739,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-eden-robotics",
     name: "Eden Robotics",
-    website: "https://www.google.com/search?q=Eden+Robotics+startup+Y+Combinator",
+    website: "https://www.edenrobotics.ai",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -749,7 +749,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-expanse-compute",
     name: "Expanse Compute",
-    website: "https://www.google.com/search?q=Expanse+Compute+startup+Y+Combinator",
+    website: "https://expanse.sh",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -759,7 +759,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-formative-intelligence",
     name: "Formative Intelligence",
-    website: "https://www.google.com/search?q=Formative+Intelligence+startup+Y+Combinator",
+    website: "https://formativeintelligence.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -769,7 +769,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-synthetic-sciences",
     name: "Synthetic Sciences",
-    website: "https://www.google.com/search?q=Synthetic+Sciences+startup+Y+Combinator",
+    website: "https://syntheticsciences.ai/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -779,7 +779,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-instaagent",
     name: "InstaAgent",
-    website: "https://www.google.com/search?q=InstaAgent+startup+Y+Combinator",
+    website: "https://instaagent.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -789,7 +789,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-jigsawstack",
     name: "JigsawStack",
-    website: "https://www.google.com/search?q=JigsawStack+startup+Y+Combinator",
+    website: "https://interfaze.ai",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -799,7 +799,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-kelai-tech",
     name: "KelAI Tech",
-    website: "https://www.google.com/search?q=KelAI+Tech+startup+Y+Combinator",
+    website: "https://kelaitech.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -809,7 +809,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-keyframe-labs",
     name: "Keyframe Labs",
-    website: "https://www.google.com/search?q=Keyframe+Labs+startup+Y+Combinator",
+    website: "https://keyframelabs.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -819,7 +819,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-klaimee-labs",
     name: "Klaimee Labs",
-    website: "https://www.google.com/search?q=Klaimee+Labs+startup+Y+Combinator",
+    website: "https://www.klaimee.ai",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -829,7 +829,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-known-quantity-labs",
     name: "Known Quantity Labs",
-    website: "https://www.google.com/search?q=Known+Quantity+Labs+startup+Y+Combinator",
+    website: "https://www.oddpool.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -839,7 +839,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-lambda-systems",
     name: "Lambda Systems",
-    website: "https://www.google.com/search?q=Lambda+Systems+startup+Y+Combinator",
+    website: "https://trymaven.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -849,7 +849,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-laminar-run",
     name: "Laminar Run",
-    website: "https://www.google.com/search?q=Laminar+Run+startup+Y+Combinator",
+    website: "https://laminar.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -859,7 +859,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-legalos",
     name: "LegalOS",
-    website: "https://www.google.com/search?q=LegalOS+startup+Y+Combinator",
+    website: "https://www.legalos.ai",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -869,7 +869,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-lumius-imaging",
     name: "Lumius Imaging",
-    website: "https://www.google.com/search?q=Lumius+Imaging+startup+Y+Combinator",
+    website: "https://www.lumius-imaging.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -879,7 +879,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-matforge",
     name: "Matforge",
-    website: "https://www.google.com/search?q=Matforge+startup+Y+Combinator",
+    website: "https://discoveredmaterials.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -889,7 +889,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-maywood-ai",
     name: "Maywood AI",
-    website: "https://www.google.com/search?q=Maywood+AI+startup+Y+Combinator",
+    website: "https://maywoodai.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -899,7 +899,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-autositu",
     name: "AutoSitu",
-    website: "https://www.google.com/search?q=AutoSitu+startup+Y+Combinator",
+    website: "https://autositu.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -909,7 +909,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-opalite-health",
     name: "Opalite Health",
-    website: "https://www.google.com/search?q=Opalite+Health+startup+Y+Combinator",
+    website: "http://opalitehealth.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -919,7 +919,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-ornadyne",
     name: "Ornadyne",
-    website: "https://www.google.com/search?q=Ornadyne+startup+Y+Combinator",
+    website: "https://ornadyne.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -929,7 +929,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-oxus-ai",
     name: "Oxus AI",
-    website: "https://www.google.com/search?q=Oxus+AI+startup+Y+Combinator",
+    website: "https://oxus-ai.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -939,7 +939,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-panta-insurance-solutions",
     name: "Panta Insurance Solutions",
-    website: "https://www.google.com/search?q=Panta+Insurance+Solutions+startup+Y+Combinator",
+    website: "https://pantainsure.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -949,7 +949,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-plena",
     name: "Plena",
-    website: "https://www.google.com/search?q=Plena+startup+Y+Combinator",
+    website: "https://www.plena.health/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -959,7 +959,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-prana-ai",
     name: "Prana AI",
-    website: "https://www.google.com/search?q=Prana+AI+startup+Y+Combinator",
+    website: "https://pranadoc.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -969,7 +969,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-prototyping",
     name: "Prototyping",
-    website: "https://www.google.com/search?q=Prototyping+startup+Y+Combinator",
+    website: "https://www.prototyping.io",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -979,7 +979,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-qomplement",
     name: "Qomplement",
-    website: "https://www.google.com/search?q=Qomplement+startup+Y+Combinator",
+    website: "https://qomplement.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -989,7 +989,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-reasonblocks",
     name: "ReasonBlocks",
-    website: "https://www.google.com/search?q=ReasonBlocks+startup+Y+Combinator",
+    website: "https://reasonblocks.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -999,7 +999,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-relay-innovations",
     name: "Relay Innovations",
-    website: "https://www.google.com/search?q=Relay+Innovations+startup+Y+Combinator",
+    website: "https://agentphone.ai/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1009,7 +1009,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-replicas-group",
     name: "Replicas Group",
-    website: "https://www.google.com/search?q=Replicas+Group+startup+Y+Combinator",
+    website: "https://tryreplicas.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1019,7 +1019,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-rmj-labs",
     name: "RMJ Labs",
-    website: "https://www.google.com/search?q=RMJ+Labs+startup+Y+Combinator",
+    website: "http://www.useandco.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1029,7 +1029,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-rudus",
     name: "Rudus",
-    website: "https://www.google.com/search?q=Rudus+startup+Y+Combinator",
+    website: "http://rudus.ai/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1039,7 +1039,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-ruma",
     name: "Ruma",
-    website: "https://www.google.com/search?q=Ruma+startup+Y+Combinator",
+    website: "https://rumacare.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1049,7 +1049,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-samora-ai",
     name: "Samora AI",
-    website: "https://www.google.com/search?q=Samora+AI+startup+Y+Combinator",
+    website: "https://samora.ai/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1059,7 +1059,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-sarah-ai",
     name: "Sarah AI",
-    website: "https://www.google.com/search?q=Sarah+AI+startup+Y+Combinator",
+    website: "https://corvera.ai/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1069,7 +1069,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-second-stage-labs",
     name: "Second Stage Labs",
-    website: "https://www.google.com/search?q=Second+Stage+Labs+startup+Y+Combinator",
+    website: "https://primitive.dev",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1079,7 +1079,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-sharedgenes",
     name: "SharedGenes",
-    website: "https://www.google.com/search?q=SharedGenes+startup+Y+Combinator",
+    website: "https://junocompanion.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1089,7 +1089,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-shotwell",
     name: "Shotwell",
-    website: "https://www.google.com/search?q=Shotwell+startup+Y+Combinator",
+    website: "http://shotwell.ai/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1099,7 +1099,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-silmaril-security",
     name: "Silmaril Security",
-    website: "https://www.google.com/search?q=Silmaril+Security+startup+Y+Combinator",
+    website: "https://silmaril.dev",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1109,7 +1109,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-smol-machines",
     name: "Smol Machines",
-    website: "https://www.google.com/search?q=Smol+Machines+startup+Y+Combinator",
+    website: "https://smolmachines.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1119,7 +1119,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-sparkley",
     name: "Sparkley",
-    website: "https://www.google.com/search?q=Sparkley+startup+Y+Combinator",
+    website: "https://tryrobby.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1129,7 +1129,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-speedtrain",
     name: "Speedtrain",
-    website: "https://www.google.com/search?q=Speedtrain+startup+Y+Combinator",
+    website: "https://talkingcomputers.ai",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1139,7 +1139,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-spotpay",
     name: "SpotPay",
-    website: "https://www.google.com/search?q=SpotPay+startup+Y+Combinator",
+    website: "https://www.spotpay.ai/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1149,7 +1149,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-surtr-defense-systems",
     name: "Surtr Defense Systems",
-    website: "https://www.google.com/search?q=Surtr+Defense+Systems+startup+Y+Combinator",
+    website: "https://surtrdefense.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1159,7 +1159,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-tenet-industries",
     name: "Tenet Industries",
-    website: "https://www.google.com/search?q=Tenet+Industries+startup+Y+Combinator",
+    website: "https://www.tenetindustries.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1169,7 +1169,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-terminal-use",
     name: "Terminal Use",
-    website: "https://www.google.com/search?q=Terminal+Use+startup+Y+Combinator",
+    website: "https://www.terminaluse.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1179,7 +1179,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-the-general-aviation-company",
     name: "The General Aviation Company",
-    website: "https://www.google.com/search?q=The+General+Aviation+Company+startup+Y+Combinator",
+    website: "https://generalaviation.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1189,7 +1189,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-unifold",
     name: "Unifold",
-    website: "https://www.google.com/search?q=Unifold+startup+Y+Combinator",
+    website: "https://unifold.io",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1199,7 +1199,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-unilabs",
     name: "Unilabs",
-    website: "https://www.google.com/search?q=Unilabs+startup+Y+Combinator",
+    website: "https://callab.ai",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1209,7 +1209,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-veriad",
     name: "Veriad",
-    website: "https://www.google.com/search?q=Veriad+startup+Y+Combinator",
+    website: "https://supafax.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1219,7 +1219,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-visibl-semiconductors",
     name: "Visibl Semiconductors",
-    website: "https://www.google.com/search?q=Visibl+Semiconductors+startup+Y+Combinator",
+    website: "https://visiblsemi.com",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1229,7 +1229,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-voxel-energy",
     name: "Voxel Energy",
-    website: "https://www.google.com/search?q=Voxel+Energy+startup+Y+Combinator",
+    website: "https://voxelenergy.com/",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1239,7 +1239,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-voygr-tech",
     name: "Voygr Tech",
-    website: "https://www.google.com/search?q=Voygr+Tech+startup+Y+Combinator",
+    website: "https://voygr.tech",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1249,7 +1249,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-workable-solutions",
     name: "Workable Solutions",
-    website: "https://www.google.com/search?q=Workable+Solutions+startup+Y+Combinator",
+    website: "https://dev.fast",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
@@ -1259,7 +1259,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-luel",
     name: "Luel",
-    website: "https://www.google.com/search?q=Luel+startup+Y+Combinator",
+    website: "https://luel.ai",
     founded: "—",
     valuation: "Seed / early-stage (private)",
     series: "SAFE",
