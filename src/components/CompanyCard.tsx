@@ -105,8 +105,9 @@ export function CompanyCard({ company, holdingPct, sector, onBack }: Props) {
 
       <p className="company-card__note">
         Holding values use disclosed fair value when available (RVII), otherwise
-        estimated from fund AUM × weight. Valuations may lag. Not investment
-        advice.
+        estimated from fund AUM × weight. Seed company valuations are often
+        undisclosed; late-stage marks are from public reporting and may lag.
+        Not investment advice.
       </p>
     </div>
   );
