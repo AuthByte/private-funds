@@ -6,6 +6,7 @@ import {
   funds,
   getFundByTicker,
 } from "@/data/funds";
+import { useFundQuotes } from "@/hooks/useFundQuotes";
 import { FundCard } from "./FundCard";
 import { FundDetail } from "./FundDetail";
 import { SectorPieChart } from "./SectorPieChart";
@@ -13,10 +14,14 @@ import { SectorPieChart } from "./SectorPieChart";
 export function Dashboard() {
   const [selectedTicker, setSelectedTicker] = useState<string | null>(null);
   const [, startTransition] = useTransition();
+  const { quotes, status: quoteStatus, fetchedAt } = useFundQuotes();
 
   const selected = selectedTicker
     ? getFundByTicker(selectedTicker) ?? null
     : null;
+  const selectedQuote = selected
+    ? quotes[selected.ticker.toUpperCase()]
+    : undefined;
 
   const overviewSectors = useMemo(
     () => aggregateSectorExposure(funds),
@@ -33,6 +38,8 @@ export function Dashboard() {
     startTransition(() => setSelectedTicker(null));
   };
 
+  const liveCount = Object.values(quotes).filter((q) => q.live).length;
+
   return (
     <div className="dashboard">
       <header className="site-header">
@@ -48,6 +55,19 @@ export function Dashboard() {
         <p className="site-header__aside">
           Track expense ratios, NAV, and portfolio exposure across listed private-market
           funds.
+          {quoteStatus === "ready" && liveCount > 0 ? (
+            <>
+              {" "}
+              Prices via Yahoo Finance
+              {fetchedAt
+                ? ` · updated ${new Date(fetchedAt).toLocaleTimeString("en-US", {
+                    hour: "numeric",
+                    minute: "2-digit",
+                  })}`
+                : null}
+              .
+            </>
+          ) : null}
         </p>
       </header>
 
@@ -71,6 +91,7 @@ export function Dashboard() {
           >
             <FundCard
               fund={fund}
+              quote={quotes[fund.ticker.toUpperCase()]}
               selected={selectedTicker === fund.ticker}
               onSelect={handleSelect}
             />
@@ -94,7 +115,7 @@ export function Dashboard() {
             <ul>
               <li>Click any fund card to open holdings by percentage.</li>
               <li>Click a private company to see valuation, series, and website.</li>
-              <li>Prices are static placeholders ready for a live quote API.</li>
+              <li>Market prices refresh from Yahoo Finance about every minute.</li>
             </ul>
             <div className="overview-keys">
               {funds.map((f) => (
@@ -111,7 +132,11 @@ export function Dashboard() {
           </div>
         </section>
       ) : (
-        <FundDetail fund={selected} onClose={handleClose} />
+        <FundDetail
+          fund={selected}
+          quote={selectedQuote}
+          onClose={handleClose}
+        />
       )}
     </div>
   );

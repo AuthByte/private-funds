@@ -7,6 +7,7 @@ import {
   getCompanyByHoldingName,
   isSelectableHolding,
 } from "@/data/companies";
+import type { FundQuote } from "@/hooks/useFundQuotes";
 import { FundLogo } from "./FundLogo";
 import { SectorPieChart } from "./SectorPieChart";
 import { CompanyCard } from "./CompanyCard";
@@ -14,6 +15,7 @@ import { HoldingLogo } from "./HoldingLogo";
 
 type Props = {
   fund: Fund;
+  quote?: FundQuote;
   onClose: () => void;
 };
 
@@ -26,9 +28,13 @@ function formatMoney(n: number) {
   });
 }
 
-export function FundDetail({ fund, onClose }: Props) {
+export function FundDetail({ fund, quote, onClose }: Props) {
   const [selectedHolding, setSelectedHolding] = useState<Holding | null>(null);
-  const premium = premiumToNav(fund.price, fund.nav);
+  const price = quote?.price ?? fund.price;
+  const priceHint = quote?.live
+    ? `Yahoo Finance · ${quote.asOf}`
+    : fund.priceAsOf;
+  const premium = premiumToNav(price, fund.nav);
   const sectors = sectorsForFund(fund);
   const maxPct = Math.max(...fund.holdings.map((h) => h.percentage), 1);
   const company = selectedHolding
@@ -62,7 +68,15 @@ export function FundDetail({ fund, onClose }: Props) {
       <p className="fund-detail__desc">{fund.description}</p>
 
       <div className="stat-grid">
-        <Stat label="Market price" value={formatMoney(fund.price)} hint={fund.priceAsOf} />
+        <Stat
+          label="Market price"
+          value={formatMoney(price)}
+          hint={
+            quote?.changePercent != null
+              ? `${quote.changePercent > 0 ? "+" : ""}${quote.changePercent.toFixed(2)}% day · ${priceHint}`
+              : priceHint
+          }
+        />
         <Stat label="NAV / share" value={formatMoney(fund.nav)} hint={`As of ${fund.navDate}`} />
         <Stat
           label="Premium / discount"
@@ -145,8 +159,8 @@ export function FundDetail({ fund, onClose }: Props) {
 
       <p className="fund-detail__disclaimer">
         Holdings and NAVs are compiled from fund websites and SEC filings and may lag
-        current marks. Market prices shown are placeholders until a live quote API is
-        wired. Not investment advice.
+        current marks. Market prices from Yahoo Finance (refreshed about every minute)
+        when available. Not investment advice.
       </p>
     </section>
   );

@@ -1,9 +1,11 @@
 import type { Fund } from "@/data/funds";
 import { premiumToNav } from "@/data/funds";
+import type { FundQuote } from "@/hooks/useFundQuotes";
 import { FundLogo } from "./FundLogo";
 
 type Props = {
   fund: Fund;
+  quote?: FundQuote;
   selected?: boolean;
   onSelect: (ticker: string) => void;
 };
@@ -17,9 +19,11 @@ function formatMoney(n: number) {
   });
 }
 
-export function FundCard({ fund, selected, onSelect }: Props) {
-  const premium = premiumToNav(fund.price, fund.nav);
+export function FundCard({ fund, quote, selected, onSelect }: Props) {
+  const price = quote?.price ?? fund.price;
+  const premium = premiumToNav(price, fund.nav);
   const pending = fund.status === "ipo_pending";
+  const changePct = quote?.changePercent;
 
   return (
     <button
@@ -49,8 +53,29 @@ export function FundCard({ fund, selected, onSelect }: Props) {
 
       <div className="fund-card__metrics">
         <div>
-          <span className="label">Price</span>
-          <strong>{formatMoney(fund.price)}</strong>
+          <span className="label">
+            Price
+            {quote?.live ? (
+              <em className="label-live" title={quote.asOf}>
+                live
+              </em>
+            ) : null}
+          </span>
+          <strong>{formatMoney(price)}</strong>
+          {changePct != null ? (
+            <small
+              className={
+                changePct > 0
+                  ? "text-premium"
+                  : changePct < 0
+                    ? "text-discount"
+                    : undefined
+              }
+            >
+              {changePct > 0 ? "+" : ""}
+              {changePct.toFixed(2)}%
+            </small>
+          ) : null}
         </div>
         <div>
           <span className="label">NAV</span>

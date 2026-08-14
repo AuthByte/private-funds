@@ -307,10 +307,26 @@ button {
   color: var(--ink-soft);
 }
 
+.fund-card__metrics .label-live {
+  margin-left: 0.35rem;
+  font-style: normal;
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  color: var(--forest);
+  text-transform: uppercase;
+}
+
 .fund-card__metrics strong {
   font-family: var(--font-mono);
   font-size: 0.86rem;
   font-weight: 500;
+}
+
+.fund-card__metrics small {
+  display: block;
+  margin-top: 0.15rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
 }
 
 .text-premium {
