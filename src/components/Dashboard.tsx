@@ -77,8 +77,8 @@ export function Dashboard() {
           <em> publicly traded.</em>
         </h1>
         <p>
-          Compare RVI, RVII, DXYZ, VCX, and ARKVX — closed-end and interval funds that
-          hold stakes in private companies. Select a fund for full holdings.
+          Compare listed private-market wrappers — RVI, RVII, DXYZ, VCX, ARKVX, NSLR,
+          BOT (RoboStrategy), and PWRL. Select a fund for full holdings.
         </p>
       </section>
 

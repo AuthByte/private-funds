@@ -353,6 +353,7 @@ export const companies: CompanyProfile[] = [
     founded: "2011",
     valuation: "~$15B+",
     series: "Late-stage",
+    aliases: ["Kraken", "Payward"],
     description:
       "Cryptocurrency exchange and financial services platform for trading, custody, and crypto banking products.",
   },
@@ -466,6 +467,290 @@ export const companies: CompanyProfile[] = [
     description:
       "Distributed GPU cloud aggregating underutilized compute for AI training and inference workloads.",
   },
+  {
+    id: "whoop",
+    name: "Whoop",
+    website: "https://www.whoop.com",
+    founded: "2012",
+    valuation: "Private (late-stage)",
+    series: "Late-stage / secondary",
+    description:
+      "Wearable fitness and recovery platform that tracks strain, sleep, and health metrics via a subscription hardware + app model.",
+  },
+  {
+    id: "vastdata",
+    name: "Vast Data",
+    website: "https://www.vastdata.com",
+    founded: "2016",
+    valuation: "Private (late-stage)",
+    series: "Series E+",
+    description:
+      "AI data platform for unstructured and structured data at scale — storage, database, and compute services used by AI labs and enterprises.",
+  },
+  {
+    id: "tensorwave",
+    name: "TensorWave",
+    website: "https://tensorwave.com",
+    founded: "2023",
+    valuation: "~$1.55B",
+    series: "Series B ($350M, 2026)",
+    description:
+      "AI cloud infrastructure provider offering AMD-based GPU clusters as an alternative to Nvidia-centric hyperscalers.",
+  },
+  {
+    id: "blinkhealth",
+    name: "Blink Health",
+    website: "https://www.blinkhealth.com",
+    founded: "2014",
+    valuation: "Private (growth)",
+    series: "Late-stage",
+    description:
+      "Digital pharmacy that negotiates cash-pay drug prices and fulfillment, aiming to lower prescription costs for consumers.",
+  },
+  {
+    id: "clickhouse",
+    name: "ClickHouse",
+    website: "https://clickhouse.com",
+    founded: "2021",
+    valuation: "Private (growth)",
+    series: "Series C+",
+    description:
+      "Open-source columnar OLAP database used for real-time analytics on large event and operational datasets.",
+  },
+  {
+    id: "huntress",
+    name: "Huntress",
+    website: "https://www.huntress.com",
+    founded: "2015",
+    valuation: "Private (growth)",
+    series: "Series D+",
+    description:
+      "Managed cybersecurity platform for MSPs and mid-market companies, focused on endpoint detection and identity threats.",
+  },
+  {
+    id: "standardbots",
+    name: "Standard Bots",
+    website: "https://standardbots.com",
+    founded: "2022",
+    valuation: "Private (growth)",
+    series: "Series C",
+    description:
+      "Industrial robot-arm company building AI-native factory automation hardware and software for manufacturing.",
+  },
+  {
+    id: "dyna",
+    name: "Dyna",
+    aliases: ["Dyna Robotics"],
+    website: "https://dyna.ai",
+    founded: "2024",
+    valuation: "Private (early)",
+    series: "Series A",
+    description:
+      "General-purpose robotics company developing autonomous systems for physical work.",
+  },
+  {
+    id: "apptronik",
+    name: "Apptronik",
+    website: "https://apptronik.com",
+    founded: "2016",
+    valuation: "Private (growth)",
+    series: "Series A+",
+    description:
+      "Humanoid robotics company building Apollo, a general-purpose robot for logistics, manufacturing, and labor-intensive work.",
+  },
+  {
+    id: "dexmate",
+    name: "Dexmate",
+    website: "https://www.dexmate.ai",
+    founded: "2024",
+    valuation: "Undisclosed (seed)",
+    series: "Seed / Seed+",
+    description:
+      "General-purpose robotics startup building dexterous manipulation systems for real-world tasks.",
+  },
+  {
+    id: "pathrobotics",
+    name: "Path Robotics",
+    website: "https://www.pathrobotics.com",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Series D",
+    description:
+      "Autonomous industrial welding robots that use AI vision to weld parts without CAD programming.",
+  },
+  {
+    id: "prometheus",
+    name: "Prometheus Industries",
+    website: "https://www.prometheus.work",
+    founded: "2025",
+    valuation: "Private (early)",
+    series: "Series B",
+    description:
+      "Jeff Bezos–backed “artificial general engineer” lab building AI tools to design and manufacture physical products faster.",
+  },
+  {
+    id: "eccentric",
+    name: "Eccentric Machines",
+    website: "https://eccentric.ai",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "Seed",
+    description:
+      "Builds AI-powered actuators and motion-control software (Sentor) so robots can move with faster, reflex-like joint control.",
+  },
+  {
+    id: "deel",
+    name: "Deel",
+    website: "https://www.deel.com",
+    founded: "2019",
+    valuation: "~$17B+",
+    series: "Late-stage",
+    description:
+      "Global payroll, HR, and contractor platform for hiring and paying teams across countries.",
+  },
+  {
+    id: "colossal",
+    name: "Colossal Biosciences",
+    aliases: ["Colossal"],
+    website: "https://colossal.com",
+    founded: "2021",
+    valuation: "~$10B+",
+    series: "Series C+",
+    description:
+      "De-extinction and genetic-engineering company working on woolly mammoth, dire wolf, and conservation genomics.",
+  },
+  {
+    id: "tether",
+    name: "Tether",
+    website: "https://tether.to",
+    founded: "2014",
+    valuation: "Private",
+    series: "Private (issuer)",
+    description:
+      "Issuer of the USDT stablecoin and related treasury / bitcoin / commodity businesses.",
+  },
+  {
+    id: "saronic",
+    name: "Saronic",
+    website: "https://www.saronic.com",
+    founded: "2022",
+    valuation: "~$4B+",
+    series: "Series C+",
+    description:
+      "Defense-tech company building autonomous surface vessels for the U.S. Navy and allied maritime missions.",
+  },
+  {
+    id: "perplexity",
+    name: "Perplexity",
+    website: "https://www.perplexity.ai",
+    founded: "2022",
+    valuation: "~$20B+",
+    series: "Late-stage",
+    description:
+      "AI answer engine that cites sources and competes with search as a conversational research product.",
+  },
+  {
+    id: "rippling",
+    name: "Rippling",
+    website: "https://www.rippling.com",
+    founded: "2016",
+    valuation: "~$16B+",
+    series: "Series G+",
+    description:
+      "Workforce platform combining HR, IT, payroll, and spend in one employee system of record.",
+  },
+  {
+    id: "figma",
+    name: "Figma",
+    website: "https://www.figma.com",
+    founded: "2012",
+    valuation: "Public (FIG)",
+    series: "Public (2025 IPO)",
+    description:
+      "Collaborative interface-design and product-development platform used by design and engineering teams.",
+  },
+  {
+    id: "waymo",
+    name: "Waymo",
+    website: "https://waymo.com",
+    founded: "2009",
+    valuation: "~$45B+",
+    series: "Alphabet subsidiary / late-stage",
+    description:
+      "Autonomous driving company operating robotaxi services and licensing self-driving technology.",
+  },
+  {
+    id: "rek",
+    name: "REK",
+    website: "https://www.google.com/search?q=REK+Inc+humanoid+robotics",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "Seed",
+    description:
+      "Humanoid robotics company held by RoboStrategy (seed preferred).",
+  },
+  {
+    id: "gmicomputing",
+    name: "GMI Computing",
+    website: "https://www.google.com/search?q=GMI+Computing+cloud",
+    founded: "2024",
+    valuation: "Undisclosed",
+    series: "Series B-2",
+    description:
+      "Cloud infrastructure company in the RoboStrategy book (Series B-2 preferred / prior SAFE exposure).",
+  },
+  {
+    id: "cyanrobotics",
+    name: "Cyan Robotics",
+    website: "https://www.google.com/search?q=Cyan+Robotics+CoCo+Robotics",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "SAFE",
+    aliases: ["CoCo Robotics"],
+    description:
+      "Logistics robotics company (dba CoCo Robotics) held via a RoboStrategy SPV SAFE.",
+  },
+  {
+    id: "noxmetals",
+    name: "Nox Metals",
+    website: "https://www.google.com/search?q=Nox+Metals+advanced+manufacturing",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "SAFE",
+    description:
+      "Advanced manufacturing company held by RoboStrategy via a SAFE convertible at the next equity round.",
+  },
+  {
+    id: "endiatx",
+    name: "Endiatx",
+    website: "https://endiatx.com",
+    founded: "2019",
+    valuation: "Private (early)",
+    series: "Series A",
+    description:
+      "Medical robotics company behind PillBot, an ingestible remotely piloted camera for GI diagnostics.",
+  },
+  {
+    id: "allonic",
+    name: "Allonic",
+    website: "https://www.google.com/search?q=Allonic+robotics+infrastructure",
+    founded: "2026",
+    valuation: "Undisclosed (pre-seed)",
+    series: "Pre-seed preferred",
+    description:
+      "Robotics infrastructure company held by RoboStrategy at pre-seed preferred.",
+  },
+  {
+    id: "purplerhombus",
+    name: "Purple Rhombus",
+    website: "https://www.google.com/search?q=Purple+Rhombus+defense+robotics",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "SAFE (via SPV)",
+    description:
+      "Defense robotics company held indirectly through an MV Funds SPV SAFE note.",
+  },
+
   {
     id: "rvii-shortwave-communications",
     name: "Shortwave Communications",
@@ -1278,7 +1563,13 @@ for (const c of companies) {
 }
 
 export function getCompanyByHoldingName(name: string): CompanyProfile | null {
-  if (/^cash\b/i.test(name) || /other holdings/i.test(name)) {
+  if (
+    /^cash\b/i.test(name) ||
+    /other holdings/i.test(name) ||
+    /other net assets/i.test(name) ||
+    /to be announced/i.test(name) ||
+    /confidential company/i.test(name)
+  ) {
     return null;
   }
   return byName.get(name.toLowerCase()) ?? null;
