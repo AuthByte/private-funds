@@ -134,13 +134,20 @@ button {
 .brand__mark {
   display: grid;
   place-items: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
-  background: linear-gradient(145deg, #1f8f5a, #0d3d2a);
-  color: #e8ffef;
-  font-size: 1.1rem;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #0b1210;
   box-shadow: 0 10px 28px rgba(61, 214, 140, 0.22);
+}
+
+.brand__mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .brand__name {

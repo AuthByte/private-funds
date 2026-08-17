@@ -7,6 +7,7 @@ import {
   getFundByTicker,
 } from "@/data/funds";
 import { useFundQuotes } from "@/hooks/useFundQuotes";
+import { BrandMark } from "./BrandMark";
 import { FundCard } from "./FundCard";
 import { FundDetail } from "./FundDetail";
 import { SectorPieChart } from "./SectorPieChart";
@@ -44,9 +45,7 @@ export function Dashboard() {
     <div className="dashboard">
       <header className="site-header">
         <div className="brand">
-          <span className="brand__mark" aria-hidden>
-            ◈
-          </span>
+          <BrandMark />
           <div>
             <p className="brand__name">Holdco</p>
             <p className="brand__tag">Public wrappers for private companies</p>
