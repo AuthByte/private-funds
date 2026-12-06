@@ -23,7 +23,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "Holdco — Private market funds dashboard",
   description:
-    "Compare publicly traded funds that hold private companies: RVI, RVII, DXYZ, VCX, ARKVX, NSLR, BOT, PWRL — expense ratios, NAV, prices, sectors, and holdings.",
+    "Compare publicly traded funds that hold private companies: RVI, RVII, DXYZ, VCX, ARKVX, NSLR, BOT, PWRL, IVAI — expense ratios, NAV, prices, sectors, and holdings.",
   applicationName: "Holdco",
   openGraph: {
     title: "Holdco — Private market funds dashboard",

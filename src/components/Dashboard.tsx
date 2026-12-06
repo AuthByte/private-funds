@@ -77,7 +77,7 @@ export function Dashboard() {
         </h1>
         <p>
           Compare listed private-market wrappers — RVI, RVII, DXYZ, VCX, ARKVX, NSLR,
-          BOT (RoboStrategy), and PWRL. Select a fund for full holdings.
+          BOT (RoboStrategy), PWRL, and IVAI. Select a fund for full holdings.
         </p>
       </section>
 

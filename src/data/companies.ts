@@ -209,6 +209,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "dbt",
     name: "dbt / Fivetran",
+    aliases: ["Fivetran", "dbt Labs"],
     website: "https://www.getdbt.com",
     founded: "2016 / 2012",
     valuation: "Combined private marks",
@@ -329,6 +330,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "vast",
     name: "Vast",
+    aliases: ["Vast Space"],
     website: "https://www.vastspace.com",
     founded: "2021",
     valuation: "Private",
@@ -581,6 +583,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "prometheus",
     name: "Prometheus Industries",
+    aliases: ["Prometheus"],
     website: "https://www.prometheus.work",
     founded: "2025",
     valuation: "Private (early)",
@@ -754,6 +757,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-shortwave-communications",
     name: "Shortwave Communications",
+    aliases: ["Tasklet"],
     website: "https://tasklet.ai",
     founded: "2026",
     valuation: "Undisclosed (seed)",
@@ -1224,6 +1228,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-panta-insurance-solutions",
     name: "Panta Insurance Solutions",
+    aliases: ["Panta Insurance"],
     website: "https://pantainsure.com",
     founded: "2025",
     valuation: "Undisclosed (seed)",
@@ -1551,7 +1556,408 @@ export const companies: CompanyProfile[] = [
     description:
       "Luel is a sourcing and licensing platform for rights-cleared multimodal training data at scale. We work with frontier AI teams to provide high-quality bespoke data collections and off-the-shelf datasets.",
   },
-
+  {
+    id: "erebor",
+    name: "Erebor Bank",
+    aliases: ["Erebor"],
+    website: "https://erebor.com",
+    founded: "2025",
+    valuation: "Private",
+    series: "Late-stage / bank charter",
+    description:
+      "New U.S. bank built for technology companies, crypto businesses, and the investors who back them.",
+  },
+  {
+    id: "whatnot",
+    name: "Whatnot",
+    website: "https://www.whatnot.com",
+    founded: "2019",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Live-shopping marketplace where collectors and sellers auction trading cards, sneakers, and other categories in real time.",
+  },
+  {
+    id: "crusoe",
+    name: "Crusoe",
+    website: "https://www.crusoe.ai",
+    founded: "2018",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Builds energy-first data centers and cloud infrastructure for AI training, often sited next to stranded or flare gas.",
+  },
+  {
+    id: "cognition",
+    name: "Cognition AI",
+    website: "https://cognition.ai",
+    founded: "2023",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "AI lab behind Devin, an autonomous software-engineering agent that writes, tests, and ships code.",
+  },
+  {
+    id: "fluidstack",
+    name: "Fluidstack",
+    aliases: ["FluidStack"],
+    website: "https://www.fluidstack.io",
+    founded: "2017",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "AI cloud that aggregates GPU capacity and operates large training clusters for labs and enterprises.",
+  },
+  {
+    id: "mercury",
+    name: "Mercury",
+    website: "https://mercury.com",
+    founded: "2017",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Banking platform for startups, offering accounts, cards, treasury, and venture-debt tools.",
+  },
+  {
+    id: "endurosat",
+    name: "EnduroSat",
+    website: "https://www.endurosat.com",
+    founded: "2015",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Builds small-satellite buses, modules, and mission services for commercial and government customers.",
+  },
+  {
+    id: "synchron",
+    name: "Synchron",
+    website: "https://synchron.com",
+    founded: "2016",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Brain-computer interface company developing a stent-like implant that reads neural signals without open-brain surgery.",
+  },
+  {
+    id: "wayve",
+    name: "Wayve",
+    website: "https://wayve.ai",
+    founded: "2017",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Embodied-AI company training end-to-end autonomous driving models for carmakers and robotaxis.",
+  },
+  {
+    id: "replit",
+    name: "Replit",
+    website: "https://replit.com",
+    founded: "2016",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Browser-based software platform where people build, run, and deploy applications with AI assistance.",
+  },
+  {
+    id: "k2space",
+    name: "K2 Space",
+    website: "https://www.k2space.com",
+    founded: "2022",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Designs large, high-power satellites meant to be cheaper to launch and operate than traditional GEO platforms.",
+  },
+  {
+    id: "freenome",
+    name: "Freenome",
+    website: "https://www.freenome.com",
+    founded: "2014",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Blood-based early cancer detection company using multiomics and machine learning.",
+  },
+  {
+    id: "cellares",
+    name: "Cellares",
+    website: "https://www.cellares.com",
+    founded: "2019",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Automates cell-therapy manufacturing with a closed, robotic production system.",
+  },
+  {
+    id: "zipline",
+    name: "Zipline",
+    website: "https://www.flyzipline.com",
+    founded: "2014",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Autonomous drone delivery network for medical supplies and retail, operating in the U.S. and abroad.",
+  },
+  {
+    id: "wonder",
+    name: "Wonder",
+    website: "https://www.wonder.com",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Food company combining delivery-first restaurants, meal kits, and a growing brick-and-mortar footprint.",
+  },
+  {
+    id: "lila",
+    name: "Lila Sciences",
+    website: "https://www.lila.ai",
+    founded: "2023",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "AI science company building automated labs that propose and run experiments.",
+  },
+  {
+    id: "lambda",
+    name: "Lambda",
+    website: "https://lambdalabs.com",
+    founded: "2012",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "GPU cloud and hardware provider for training and serving machine-learning models.",
+  },
+  {
+    id: "alamar",
+    name: "Alamar Biosciences",
+    website: "https://alamarbio.com",
+    founded: "2018",
+    valuation: "Public",
+    series: "Public",
+    description:
+      "Life-science tools company focused on high-sensitivity protein detection for research and diagnostics.",
+  },
+  {
+    id: "manna",
+    name: "Manna",
+    website: "https://www.manna.aero",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Drone delivery company operating suburban food and parcel routes, starting in Ireland and expanding abroad.",
+  },
+  {
+    id: "alphabet",
+    name: "Alphabet",
+    website: "https://abc.xyz",
+    founded: "2015",
+    valuation: "Public (GOOGL)",
+    series: "Public",
+    description:
+      "Parent of Google, YouTube, Waymo, and other businesses. Held by ARK Venture as a public equity.",
+  },
+  {
+    id: "tempus",
+    name: "Tempus AI",
+    website: "https://www.tempus.com",
+    founded: "2015",
+    valuation: "Public (TEM)",
+    series: "Public",
+    description:
+      "Precision-medicine company combining clinical data, genomics, and AI diagnostics. Public as TEM.",
+  },
+  {
+    id: "absci",
+    name: "Absci",
+    website: "https://www.absci.com",
+    founded: "2011",
+    valuation: "Public (ABSI)",
+    series: "Public",
+    description:
+      "Generative-AI drug discovery company designing antibodies and other biologics. Public as ABSI.",
+  },
+  {
+    id: "crispr",
+    name: "CRISPR Therapeutics",
+    website: "https://www.crisprtx.com",
+    founded: "2013",
+    valuation: "Public (CRSP)",
+    series: "Public",
+    description:
+      "Gene-editing company developing CRISPR-based medicines, including the approved therapy Casgevy. Public as CRSP.",
+  },
+  {
+    id: "iambic",
+    name: "Iambic Therapeutics",
+    website: "https://www.iambic.ai",
+    founded: "2019",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "AI drug-discovery company designing small-molecule candidates and advancing its own oncology pipeline.",
+  },
+  {
+    id: "nscale",
+    name: "Nscale",
+    website: "https://www.nscale.com",
+    founded: "2024",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "European AI cloud building GPU clusters and data-center capacity for model training and inference.",
+  },
+  {
+    id: "span",
+    name: "Span",
+    website: "https://www.span.io",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Smart electrical panel and home-energy software that manages solar, batteries, EV charging, and circuits.",
+  },
+  {
+    id: "polymarket",
+    name: "Polymarket",
+    website: "https://polymarket.com",
+    founded: "2020",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Prediction-market platform where people trade contracts on politics, economics, and other events.",
+  },
+  {
+    id: "locus",
+    name: "Locus Robotics",
+    website: "https://locusrobotics.com",
+    founded: "2014",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Warehouse robots that work alongside people to pick and move e-commerce orders.",
+  },
+  {
+    id: "liquiddeath",
+    name: "Liquid Death",
+    website: "https://liquiddeath.com",
+    founded: "2019",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Canned-water brand sold with a heavy-metal marketing style, plus sparkling and iced-tea extensions.",
+  },
+  {
+    id: "hearth",
+    name: "Hearth",
+    website: "https://www.gethearth.com",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Point-of-sale financing for home-improvement contractors, offered under Shogun Enterprises.",
+  },
+  {
+    id: "coreweave",
+    name: "CoreWeave",
+    website: "https://www.coreweave.com",
+    founded: "2017",
+    valuation: "Public (CRWV)",
+    series: "Public",
+    description:
+      "GPU cloud built for AI workloads. Public as CRWV; Neostellar’s exposure is through a fund vehicle.",
+  },
+  {
+    id: "plaid",
+    name: "Plaid",
+    website: "https://plaid.com",
+    founded: "2013",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Financial-data network that connects consumer bank accounts to fintech apps.",
+  },
+  {
+    id: "fourkites",
+    name: "FourKites",
+    website: "https://www.fourkites.com",
+    founded: "2014",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Supply-chain visibility platform tracking freight across truck, rail, ocean, and air.",
+  },
+  {
+    id: "lime",
+    name: "Lime",
+    website: "https://www.li.me",
+    founded: "2017",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Shared electric bikes and scooters operating in cities worldwide. Legal entity Neutron Holdings.",
+  },
+  {
+    id: "varo",
+    name: "Varo Money",
+    website: "https://www.varomoney.com",
+    founded: "2015",
+    valuation: "Private",
+    series: "Late-stage / bank",
+    description:
+      "Digital bank offering checking, savings, and credit products through a national bank charter.",
+  },
+  {
+    id: "atoms",
+    name: "Atoms",
+    website: "https://www.atoms.com",
+    founded: "2017",
+    valuation: "Private",
+    series: "Growth",
+    description:
+      "Direct-to-consumer footwear brand (legal entity CSS Solutions) known for knit shoes sold in fractional sizes.",
+  },
+  {
+    id: "stoke",
+    name: "Stoke Space",
+    website: "https://www.stokespace.com",
+    founded: "2019",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Launch company developing a fully reusable rocket, with a focus on rapid reflight of the upper stage.",
+  },
+  {
+    id: "maven",
+    name: "Maven Robotics",
+    website: "https://www.mavenrobotics.com",
+    founded: "2024",
+    valuation: "Private (early)",
+    series: "Early",
+    description:
+      "Robotics company in the RoboStrategy book. The position was the fund’s previously undisclosed investment.",
+  },
+  {
+    id: "payjoy",
+    name: "PayJoy",
+    website: "https://www.payjoy.com",
+    founded: "2015",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Locks smartphones as collateral so people with thin credit files can finance a phone and build a payment history.",
+  },
+  {
+    id: "stormwind",
+    name: "StormWind",
+    website: "https://stormwind.com",
+    founded: "2012",
+    valuation: "Private",
+    series: "Affiliate",
+    description:
+      "Live IT-training platform. Held by Neostellar as an affiliate investment.",
+  },
 ];
 
 const byName = new Map<string, CompanyProfile>();
@@ -1568,7 +1974,12 @@ export function getCompanyByHoldingName(name: string): CompanyProfile | null {
     /other holdings/i.test(name) ||
     /other net assets/i.test(name) ||
     /to be announced/i.test(name) ||
-    /confidential company/i.test(name)
+    /confidential/i.test(name) ||
+    /treasury/i.test(name) ||
+    /promissory/i.test(name) ||
+    /cmbs/i.test(name) ||
+    /other private/i.test(name) ||
+    /\(fund\)/i.test(name)
   ) {
     return null;
   }
