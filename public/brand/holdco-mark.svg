@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Holdco">
+  <defs>
+    <linearGradient id="holdco-stroke" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dffc4"/>
+      <stop offset="100%" stop-color="#e8a06a"/>
+    </linearGradient>
+    <linearGradient id="holdco-core" x1="22" y1="14" x2="42" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b8ffe0"/>
+      <stop offset="55%" stop-color="#3dd68c"/>
+      <stop offset="100%" stop-color="#e8a06a"/>
+    </linearGradient>
+    <filter id="holdco-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0b1210"/>
+  <rect x="10" y="10" width="44" height="44" rx="12" fill="none" stroke="url(#holdco-stroke)" stroke-width="1.6" filter="url(#holdco-glow)"/>
+  <g transform="rotate(14 32 32)" filter="url(#holdco-glow)">
+    <rect x="18.5" y="18.5" width="27" height="27" rx="7" fill="none" stroke="url(#holdco-stroke)" stroke-width="1.35"/>
+  </g>
+  <path
+    filter="url(#holdco-glow)"
+    fill="url(#holdco-core)"
+    d="M32 16c1.15 8.2 7.8 14.85 16 16-8.2 1.15-14.85 7.8-16 16-1.15-8.2-7.8-14.85-16-16 8.2-1.15 14.85-7.8 16-16z"
+  />
+</svg>

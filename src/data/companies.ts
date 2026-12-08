@@ -209,6 +209,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "dbt",
     name: "dbt / Fivetran",
+    aliases: ["Fivetran", "dbt Labs"],
     website: "https://www.getdbt.com",
     founded: "2016 / 2012",
     valuation: "Combined private marks",
@@ -329,6 +330,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "vast",
     name: "Vast",
+    aliases: ["Vast Space"],
     website: "https://www.vastspace.com",
     founded: "2021",
     valuation: "Private",
@@ -353,6 +355,7 @@ export const companies: CompanyProfile[] = [
     founded: "2011",
     valuation: "~$15B+",
     series: "Late-stage",
+    aliases: ["Kraken", "Payward"],
     description:
       "Cryptocurrency exchange and financial services platform for trading, custody, and crypto banking products.",
   },
@@ -467,8 +470,294 @@ export const companies: CompanyProfile[] = [
       "Distributed GPU cloud aggregating underutilized compute for AI training and inference workloads.",
   },
   {
+    id: "whoop",
+    name: "Whoop",
+    website: "https://www.whoop.com",
+    founded: "2012",
+    valuation: "Private (late-stage)",
+    series: "Late-stage / secondary",
+    description:
+      "Wearable fitness and recovery platform that tracks strain, sleep, and health metrics via a subscription hardware + app model.",
+  },
+  {
+    id: "vastdata",
+    name: "Vast Data",
+    website: "https://www.vastdata.com",
+    founded: "2016",
+    valuation: "Private (late-stage)",
+    series: "Series E+",
+    description:
+      "AI data platform for unstructured and structured data at scale — storage, database, and compute services used by AI labs and enterprises.",
+  },
+  {
+    id: "tensorwave",
+    name: "TensorWave",
+    website: "https://tensorwave.com",
+    founded: "2023",
+    valuation: "~$1.55B",
+    series: "Series B ($350M, 2026)",
+    description:
+      "AI cloud infrastructure provider offering AMD-based GPU clusters as an alternative to Nvidia-centric hyperscalers.",
+  },
+  {
+    id: "blinkhealth",
+    name: "Blink Health",
+    website: "https://www.blinkhealth.com",
+    founded: "2014",
+    valuation: "Private (growth)",
+    series: "Late-stage",
+    description:
+      "Digital pharmacy that negotiates cash-pay drug prices and fulfillment, aiming to lower prescription costs for consumers.",
+  },
+  {
+    id: "clickhouse",
+    name: "ClickHouse",
+    website: "https://clickhouse.com",
+    founded: "2021",
+    valuation: "Private (growth)",
+    series: "Series C+",
+    description:
+      "Open-source columnar OLAP database used for real-time analytics on large event and operational datasets.",
+  },
+  {
+    id: "huntress",
+    name: "Huntress",
+    website: "https://www.huntress.com",
+    founded: "2015",
+    valuation: "Private (growth)",
+    series: "Series D+",
+    description:
+      "Managed cybersecurity platform for MSPs and mid-market companies, focused on endpoint detection and identity threats.",
+  },
+  {
+    id: "standardbots",
+    name: "Standard Bots",
+    website: "https://standardbots.com",
+    founded: "2022",
+    valuation: "Private (growth)",
+    series: "Series C",
+    description:
+      "Industrial robot-arm company building AI-native factory automation hardware and software for manufacturing.",
+  },
+  {
+    id: "dyna",
+    name: "Dyna",
+    aliases: ["Dyna Robotics"],
+    website: "https://dyna.ai",
+    founded: "2024",
+    valuation: "Private (early)",
+    series: "Series A",
+    description:
+      "General-purpose robotics company developing autonomous systems for physical work.",
+  },
+  {
+    id: "apptronik",
+    name: "Apptronik",
+    website: "https://apptronik.com",
+    founded: "2016",
+    valuation: "Private (growth)",
+    series: "Series A+",
+    description:
+      "Humanoid robotics company building Apollo, a general-purpose robot for logistics, manufacturing, and labor-intensive work.",
+  },
+  {
+    id: "dexmate",
+    name: "Dexmate",
+    website: "https://www.dexmate.ai",
+    founded: "2024",
+    valuation: "Undisclosed (seed)",
+    series: "Seed / Seed+",
+    description:
+      "General-purpose robotics startup building dexterous manipulation systems for real-world tasks.",
+  },
+  {
+    id: "pathrobotics",
+    name: "Path Robotics",
+    website: "https://www.pathrobotics.com",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Series D",
+    description:
+      "Autonomous industrial welding robots that use AI vision to weld parts without CAD programming.",
+  },
+  {
+    id: "prometheus",
+    name: "Prometheus Industries",
+    aliases: ["Prometheus"],
+    website: "https://www.prometheus.work",
+    founded: "2025",
+    valuation: "Private (early)",
+    series: "Series B",
+    description:
+      "Jeff Bezos–backed “artificial general engineer” lab building AI tools to design and manufacture physical products faster.",
+  },
+  {
+    id: "eccentric",
+    name: "Eccentric Machines",
+    website: "https://eccentric.ai",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "Seed",
+    description:
+      "Builds AI-powered actuators and motion-control software (Sentor) so robots can move with faster, reflex-like joint control.",
+  },
+  {
+    id: "deel",
+    name: "Deel",
+    website: "https://www.deel.com",
+    founded: "2019",
+    valuation: "~$17B+",
+    series: "Late-stage",
+    description:
+      "Global payroll, HR, and contractor platform for hiring and paying teams across countries.",
+  },
+  {
+    id: "colossal",
+    name: "Colossal Biosciences",
+    aliases: ["Colossal"],
+    website: "https://colossal.com",
+    founded: "2021",
+    valuation: "~$10B+",
+    series: "Series C+",
+    description:
+      "De-extinction and genetic-engineering company working on woolly mammoth, dire wolf, and conservation genomics.",
+  },
+  {
+    id: "tether",
+    name: "Tether",
+    website: "https://tether.to",
+    founded: "2014",
+    valuation: "Private",
+    series: "Private (issuer)",
+    description:
+      "Issuer of the USDT stablecoin and related treasury / bitcoin / commodity businesses.",
+  },
+  {
+    id: "saronic",
+    name: "Saronic",
+    website: "https://www.saronic.com",
+    founded: "2022",
+    valuation: "~$4B+",
+    series: "Series C+",
+    description:
+      "Defense-tech company building autonomous surface vessels for the U.S. Navy and allied maritime missions.",
+  },
+  {
+    id: "perplexity",
+    name: "Perplexity",
+    website: "https://www.perplexity.ai",
+    founded: "2022",
+    valuation: "~$20B+",
+    series: "Late-stage",
+    description:
+      "AI answer engine that cites sources and competes with search as a conversational research product.",
+  },
+  {
+    id: "rippling",
+    name: "Rippling",
+    website: "https://www.rippling.com",
+    founded: "2016",
+    valuation: "~$16B+",
+    series: "Series G+",
+    description:
+      "Workforce platform combining HR, IT, payroll, and spend in one employee system of record.",
+  },
+  {
+    id: "figma",
+    name: "Figma",
+    website: "https://www.figma.com",
+    founded: "2012",
+    valuation: "Public (FIG)",
+    series: "Public (2025 IPO)",
+    description:
+      "Collaborative interface-design and product-development platform used by design and engineering teams.",
+  },
+  {
+    id: "waymo",
+    name: "Waymo",
+    website: "https://waymo.com",
+    founded: "2009",
+    valuation: "~$45B+",
+    series: "Alphabet subsidiary / late-stage",
+    description:
+      "Autonomous driving company operating robotaxi services and licensing self-driving technology.",
+  },
+  {
+    id: "rek",
+    name: "REK",
+    website: "https://www.google.com/search?q=REK+Inc+humanoid+robotics",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "Seed",
+    description:
+      "Humanoid robotics company held by RoboStrategy (seed preferred).",
+  },
+  {
+    id: "gmicomputing",
+    name: "GMI Computing",
+    website: "https://www.google.com/search?q=GMI+Computing+cloud",
+    founded: "2024",
+    valuation: "Undisclosed",
+    series: "Series B-2",
+    description:
+      "Cloud infrastructure company in the RoboStrategy book (Series B-2 preferred / prior SAFE exposure).",
+  },
+  {
+    id: "cyanrobotics",
+    name: "Cyan Robotics",
+    website: "https://www.google.com/search?q=Cyan+Robotics+CoCo+Robotics",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "SAFE",
+    aliases: ["CoCo Robotics"],
+    description:
+      "Logistics robotics company (dba CoCo Robotics) held via a RoboStrategy SPV SAFE.",
+  },
+  {
+    id: "noxmetals",
+    name: "Nox Metals",
+    website: "https://www.google.com/search?q=Nox+Metals+advanced+manufacturing",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "SAFE",
+    description:
+      "Advanced manufacturing company held by RoboStrategy via a SAFE convertible at the next equity round.",
+  },
+  {
+    id: "endiatx",
+    name: "Endiatx",
+    website: "https://endiatx.com",
+    founded: "2019",
+    valuation: "Private (early)",
+    series: "Series A",
+    description:
+      "Medical robotics company behind PillBot, an ingestible remotely piloted camera for GI diagnostics.",
+  },
+  {
+    id: "allonic",
+    name: "Allonic",
+    website: "https://www.google.com/search?q=Allonic+robotics+infrastructure",
+    founded: "2026",
+    valuation: "Undisclosed (pre-seed)",
+    series: "Pre-seed preferred",
+    description:
+      "Robotics infrastructure company held by RoboStrategy at pre-seed preferred.",
+  },
+  {
+    id: "purplerhombus",
+    name: "Purple Rhombus",
+    website: "https://www.google.com/search?q=Purple+Rhombus+defense+robotics",
+    founded: "2025",
+    valuation: "Undisclosed (seed)",
+    series: "SAFE (via SPV)",
+    description:
+      "Defense robotics company held indirectly through an MV Funds SPV SAFE note.",
+  },
+
+  {
     id: "rvii-shortwave-communications",
     name: "Shortwave Communications",
+    aliases: ["Tasklet"],
     website: "https://tasklet.ai",
     founded: "2026",
     valuation: "Undisclosed (seed)",
@@ -939,6 +1228,7 @@ export const companies: CompanyProfile[] = [
   {
     id: "rvii-panta-insurance-solutions",
     name: "Panta Insurance Solutions",
+    aliases: ["Panta Insurance"],
     website: "https://pantainsure.com",
     founded: "2025",
     valuation: "Undisclosed (seed)",
@@ -1266,7 +1556,408 @@ export const companies: CompanyProfile[] = [
     description:
       "Luel is a sourcing and licensing platform for rights-cleared multimodal training data at scale. We work with frontier AI teams to provide high-quality bespoke data collections and off-the-shelf datasets.",
   },
-
+  {
+    id: "erebor",
+    name: "Erebor Bank",
+    aliases: ["Erebor"],
+    website: "https://erebor.com",
+    founded: "2025",
+    valuation: "Private",
+    series: "Late-stage / bank charter",
+    description:
+      "New U.S. bank built for technology companies, crypto businesses, and the investors who back them.",
+  },
+  {
+    id: "whatnot",
+    name: "Whatnot",
+    website: "https://www.whatnot.com",
+    founded: "2019",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Live-shopping marketplace where collectors and sellers auction trading cards, sneakers, and other categories in real time.",
+  },
+  {
+    id: "crusoe",
+    name: "Crusoe",
+    website: "https://www.crusoe.ai",
+    founded: "2018",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Builds energy-first data centers and cloud infrastructure for AI training, often sited next to stranded or flare gas.",
+  },
+  {
+    id: "cognition",
+    name: "Cognition AI",
+    website: "https://cognition.ai",
+    founded: "2023",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "AI lab behind Devin, an autonomous software-engineering agent that writes, tests, and ships code.",
+  },
+  {
+    id: "fluidstack",
+    name: "Fluidstack",
+    aliases: ["FluidStack"],
+    website: "https://www.fluidstack.io",
+    founded: "2017",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "AI cloud that aggregates GPU capacity and operates large training clusters for labs and enterprises.",
+  },
+  {
+    id: "mercury",
+    name: "Mercury",
+    website: "https://mercury.com",
+    founded: "2017",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Banking platform for startups, offering accounts, cards, treasury, and venture-debt tools.",
+  },
+  {
+    id: "endurosat",
+    name: "EnduroSat",
+    website: "https://www.endurosat.com",
+    founded: "2015",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Builds small-satellite buses, modules, and mission services for commercial and government customers.",
+  },
+  {
+    id: "synchron",
+    name: "Synchron",
+    website: "https://synchron.com",
+    founded: "2016",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Brain-computer interface company developing a stent-like implant that reads neural signals without open-brain surgery.",
+  },
+  {
+    id: "wayve",
+    name: "Wayve",
+    website: "https://wayve.ai",
+    founded: "2017",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Embodied-AI company training end-to-end autonomous driving models for carmakers and robotaxis.",
+  },
+  {
+    id: "replit",
+    name: "Replit",
+    website: "https://replit.com",
+    founded: "2016",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Browser-based software platform where people build, run, and deploy applications with AI assistance.",
+  },
+  {
+    id: "k2space",
+    name: "K2 Space",
+    website: "https://www.k2space.com",
+    founded: "2022",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Designs large, high-power satellites meant to be cheaper to launch and operate than traditional GEO platforms.",
+  },
+  {
+    id: "freenome",
+    name: "Freenome",
+    website: "https://www.freenome.com",
+    founded: "2014",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Blood-based early cancer detection company using multiomics and machine learning.",
+  },
+  {
+    id: "cellares",
+    name: "Cellares",
+    website: "https://www.cellares.com",
+    founded: "2019",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Automates cell-therapy manufacturing with a closed, robotic production system.",
+  },
+  {
+    id: "zipline",
+    name: "Zipline",
+    website: "https://www.flyzipline.com",
+    founded: "2014",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Autonomous drone delivery network for medical supplies and retail, operating in the U.S. and abroad.",
+  },
+  {
+    id: "wonder",
+    name: "Wonder",
+    website: "https://www.wonder.com",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Food company combining delivery-first restaurants, meal kits, and a growing brick-and-mortar footprint.",
+  },
+  {
+    id: "lila",
+    name: "Lila Sciences",
+    website: "https://www.lila.ai",
+    founded: "2023",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "AI science company building automated labs that propose and run experiments.",
+  },
+  {
+    id: "lambda",
+    name: "Lambda",
+    website: "https://lambdalabs.com",
+    founded: "2012",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "GPU cloud and hardware provider for training and serving machine-learning models.",
+  },
+  {
+    id: "alamar",
+    name: "Alamar Biosciences",
+    website: "https://alamarbio.com",
+    founded: "2018",
+    valuation: "Public",
+    series: "Public",
+    description:
+      "Life-science tools company focused on high-sensitivity protein detection for research and diagnostics.",
+  },
+  {
+    id: "manna",
+    name: "Manna",
+    website: "https://www.manna.aero",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Drone delivery company operating suburban food and parcel routes, starting in Ireland and expanding abroad.",
+  },
+  {
+    id: "alphabet",
+    name: "Alphabet",
+    website: "https://abc.xyz",
+    founded: "2015",
+    valuation: "Public (GOOGL)",
+    series: "Public",
+    description:
+      "Parent of Google, YouTube, Waymo, and other businesses. Held by ARK Venture as a public equity.",
+  },
+  {
+    id: "tempus",
+    name: "Tempus AI",
+    website: "https://www.tempus.com",
+    founded: "2015",
+    valuation: "Public (TEM)",
+    series: "Public",
+    description:
+      "Precision-medicine company combining clinical data, genomics, and AI diagnostics. Public as TEM.",
+  },
+  {
+    id: "absci",
+    name: "Absci",
+    website: "https://www.absci.com",
+    founded: "2011",
+    valuation: "Public (ABSI)",
+    series: "Public",
+    description:
+      "Generative-AI drug discovery company designing antibodies and other biologics. Public as ABSI.",
+  },
+  {
+    id: "crispr",
+    name: "CRISPR Therapeutics",
+    website: "https://www.crisprtx.com",
+    founded: "2013",
+    valuation: "Public (CRSP)",
+    series: "Public",
+    description:
+      "Gene-editing company developing CRISPR-based medicines, including the approved therapy Casgevy. Public as CRSP.",
+  },
+  {
+    id: "iambic",
+    name: "Iambic Therapeutics",
+    website: "https://www.iambic.ai",
+    founded: "2019",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "AI drug-discovery company designing small-molecule candidates and advancing its own oncology pipeline.",
+  },
+  {
+    id: "nscale",
+    name: "Nscale",
+    website: "https://www.nscale.com",
+    founded: "2024",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "European AI cloud building GPU clusters and data-center capacity for model training and inference.",
+  },
+  {
+    id: "span",
+    name: "Span",
+    website: "https://www.span.io",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Smart electrical panel and home-energy software that manages solar, batteries, EV charging, and circuits.",
+  },
+  {
+    id: "polymarket",
+    name: "Polymarket",
+    website: "https://polymarket.com",
+    founded: "2020",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Prediction-market platform where people trade contracts on politics, economics, and other events.",
+  },
+  {
+    id: "locus",
+    name: "Locus Robotics",
+    website: "https://locusrobotics.com",
+    founded: "2014",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Warehouse robots that work alongside people to pick and move e-commerce orders.",
+  },
+  {
+    id: "liquiddeath",
+    name: "Liquid Death",
+    website: "https://liquiddeath.com",
+    founded: "2019",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Canned-water brand sold with a heavy-metal marketing style, plus sparkling and iced-tea extensions.",
+  },
+  {
+    id: "hearth",
+    name: "Hearth",
+    website: "https://www.gethearth.com",
+    founded: "2018",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Point-of-sale financing for home-improvement contractors, offered under Shogun Enterprises.",
+  },
+  {
+    id: "coreweave",
+    name: "CoreWeave",
+    website: "https://www.coreweave.com",
+    founded: "2017",
+    valuation: "Public (CRWV)",
+    series: "Public",
+    description:
+      "GPU cloud built for AI workloads. Public as CRWV; Neostellar’s exposure is through a fund vehicle.",
+  },
+  {
+    id: "plaid",
+    name: "Plaid",
+    website: "https://plaid.com",
+    founded: "2013",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Financial-data network that connects consumer bank accounts to fintech apps.",
+  },
+  {
+    id: "fourkites",
+    name: "FourKites",
+    website: "https://www.fourkites.com",
+    founded: "2014",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Supply-chain visibility platform tracking freight across truck, rail, ocean, and air.",
+  },
+  {
+    id: "lime",
+    name: "Lime",
+    website: "https://www.li.me",
+    founded: "2017",
+    valuation: "Private (late-stage)",
+    series: "Late-stage",
+    description:
+      "Shared electric bikes and scooters operating in cities worldwide. Legal entity Neutron Holdings.",
+  },
+  {
+    id: "varo",
+    name: "Varo Money",
+    website: "https://www.varomoney.com",
+    founded: "2015",
+    valuation: "Private",
+    series: "Late-stage / bank",
+    description:
+      "Digital bank offering checking, savings, and credit products through a national bank charter.",
+  },
+  {
+    id: "atoms",
+    name: "Atoms",
+    website: "https://www.atoms.com",
+    founded: "2017",
+    valuation: "Private",
+    series: "Growth",
+    description:
+      "Direct-to-consumer footwear brand (legal entity CSS Solutions) known for knit shoes sold in fractional sizes.",
+  },
+  {
+    id: "stoke",
+    name: "Stoke Space",
+    website: "https://www.stokespace.com",
+    founded: "2019",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Launch company developing a fully reusable rocket, with a focus on rapid reflight of the upper stage.",
+  },
+  {
+    id: "maven",
+    name: "Maven Robotics",
+    website: "https://www.mavenrobotics.com",
+    founded: "2024",
+    valuation: "Private (early)",
+    series: "Early",
+    description:
+      "Robotics company in the RoboStrategy book. The position was the fund’s previously undisclosed investment.",
+  },
+  {
+    id: "payjoy",
+    name: "PayJoy",
+    website: "https://www.payjoy.com",
+    founded: "2015",
+    valuation: "Private (growth)",
+    series: "Growth",
+    description:
+      "Locks smartphones as collateral so people with thin credit files can finance a phone and build a payment history.",
+  },
+  {
+    id: "stormwind",
+    name: "StormWind",
+    website: "https://stormwind.com",
+    founded: "2012",
+    valuation: "Private",
+    series: "Affiliate",
+    description:
+      "Live IT-training platform. Held by Neostellar as an affiliate investment.",
+  },
 ];
 
 const byName = new Map<string, CompanyProfile>();
@@ -1278,7 +1969,18 @@ for (const c of companies) {
 }
 
 export function getCompanyByHoldingName(name: string): CompanyProfile | null {
-  if (/^cash\b/i.test(name) || /other holdings/i.test(name)) {
+  if (
+    /^cash\b/i.test(name) ||
+    /other holdings/i.test(name) ||
+    /other net assets/i.test(name) ||
+    /to be announced/i.test(name) ||
+    /confidential/i.test(name) ||
+    /treasury/i.test(name) ||
+    /promissory/i.test(name) ||
+    /cmbs/i.test(name) ||
+    /other private/i.test(name) ||
+    /\(fund\)/i.test(name)
+  ) {
     return null;
   }
   return byName.get(name.toLowerCase()) ?? null;

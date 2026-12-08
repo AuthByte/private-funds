@@ -23,7 +23,19 @@ const ibmPlexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "Holdco — Private market funds dashboard",
   description:
-    "Compare publicly traded funds that hold private companies: RVI, RVII, DXYZ, VCX, ARKVX — expense ratios, NAV, prices, sectors, and holdings.",
+    "Compare publicly traded funds that hold private companies: RVI, RVII, DXYZ, VCX, ARKVX, NSLR, BOT, PWRL, IVAI — expense ratios, NAV, prices, sectors, and holdings.",
+  applicationName: "Holdco",
+  openGraph: {
+    title: "Holdco — Private market funds dashboard",
+    description:
+      "Public wrappers for private companies. Compare listed funds, holdings, NAV, and live prices.",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Holdco",
+    description: "Public wrappers for private companies.",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
